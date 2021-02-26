@@ -2,13 +2,13 @@
 
 ## Index
 
-- Game Design Document
-- Tech Design Document
-- Production Plan
-- GUI Design Document
-- Art Bible
-- Audio Bible
-- QA Workflow
+- [Game Design Document](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document)
+- [Tech Design Document](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document)
+- [Production Plan](https://github.com/MagiX7/Project-II/wiki/Production-Plan)
+- [GUI Design Document](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document)
+- [Art Bible](https://github.com/MagiX7/Project-II/wiki/Art-Bible)
+- [Audio Bible](https://github.com/MagiX7/Project-II/wiki/Audio-Bible)
+- [QA Workflow](https://github.com/MagiX7/Project-II/wiki/QA-Workflow)
 
 ## Contributors 
 
