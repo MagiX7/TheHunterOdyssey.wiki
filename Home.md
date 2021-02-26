@@ -1,4 +1,4 @@
-## Risk and Contingency list
+## Risk and Contingency List
 
 | Risk Event | Impact | Contingency Plan |
 | ---------- | --------- | ---------- |
