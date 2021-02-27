@@ -10,3 +10,4 @@
 | Some assets have an error | Medium | Try to fix it by ourselves |
 | PC from a member stops working | High | Try to get a laptop or redistributing his tasks momentarily |
 | Member can not work because personal stuff | Very High | Redistribute his work to the rest of the members |
+| One of the game pillars doesn't work, makes the game boring | Very High | Think a new game pillar or rewrite the actual game pillar to make it more fun |
