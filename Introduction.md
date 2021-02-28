@@ -1,1 +1,0 @@
-This is the Tech Design Document for "Unknown Project". We will develop this project using C++ and SDL
