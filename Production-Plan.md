@@ -8,13 +8,13 @@
   
   - [Milestones](https://github.com/MagiX7/Project-II/wiki/Production-Plan#milestones)
 
-    - [Concept Discovery](https://github.com/MagiX7/Project-II/wiki/Production-Plan#concept-discovery)
+    - [Concept Discovery](https://github.com/MagiX7/Project-II/wiki/Production-Plan#concept-discovery-14th-march)
     
     - [Vertical Slice](https://github.com/MagiX7/Project-II/wiki/Production-Plan#vertical-slice)
   
-    - [Alpha](https://github.com/MagiX7/Project-II/wiki/Production-Plan#alpha)
+    - [Alpha](https://github.com/MagiX7/Project-II/wiki/Production-Plan#alpha-16th-may)
   
-    - [Gold](https://github.com/MagiX7/Project-II/wiki/Production-Plan#gold)
+    - [Gold](https://github.com/MagiX7/Project-II/wiki/Production-Plan#gold-3rd-june)
 
 - [Risk and Contingency List](https://github.com/MagiX7/Project-II/wiki/Production-Plan#risk-and-contingency-list)
 
@@ -47,6 +47,7 @@
 - Support keyboard and gamepad inputs
 - 3 types of enemies 
 - Turn-based combat
+- Adapting code to EASTL
 
 #### Alpha (16th May)
 
