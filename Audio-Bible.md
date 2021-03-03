@@ -70,3 +70,6 @@ _boss_theme_1, boss_theme_2, credits_theme, fight_theme_2, fignt_theme_1 and win
 _dungeon_theme_1, dungeon_theme_2, final_boss_theme, game_over, intro_theme, village_theme_1 and village_theme_2_ are from https://svl.itch.io/rpg-music-pack-svl
 
 All FX are from https://kronbits.itch.io/freesfx
+
+
+[Return Home](https://github.com/MagiX7/Project-II/wiki)
