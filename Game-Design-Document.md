@@ -12,7 +12,9 @@
 ## Game Pillars
 
 - Turn-based combat
+
 -Puzzles
+
 -narrative
 
 ## Narrative Structure
@@ -20,14 +22,19 @@
 ## Controls
 
 -[W] Move Forward
+
 -[A] Move Left
+
 -[D] Move Right
+
 -[E] Open Menu
 
 ## Gameplay Features
 
 - Turn-based combat system
+
 - Puzzles
+
 - Inventory system
 
 ## Maps
