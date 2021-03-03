@@ -1,2 +1,54 @@
 Art Bible
  
+
+## Art Guidelines
+
+Our game assets are obtained from the internet, paid or free. The art should follow a set of specific guidelines, that way we can assure the art of our game is consistent and each member of the team can implement new art following this guidelines:
+
+* Pixel art style.
+* Avoid any realistic type of art.
+* Use warm colours even in the shadows.
+* Top-Down game feeling.
+* This document explains the visual direction of the game.
+* **This document is fully artistic, any update in the UX won't be represented in this presentation.**
+
+## Scenarios
+
+The player should be able to understand who the enemy is and the allys, so having a scenario that blends perfectly with the characters is a must.
+
+(Include image)
+
+
+##  Camera view 
+
+The game has to be seen from top view, with cheated perspective, that way the player can identify assets easily and feel more attracted to the characters.
+
+(Include image)
+
+## Character palette
+
+The character palette should be made in a way that you can understand who the enemy is and your allys. Generally speaking, allys should have lighter colours and enemies, for the other side, more darker ones. 
+
+By doing and/or including new characters, the artist has to follow the next guidelines:
+
+* Use outlines for the characters (As seen in the picture).
+* Use a maximum of 4-6 color palette.
+* Heads are generally a little bit bigger than the body.
+
+(Include image)
+
+## Armor style
+
+As a main asset in the game, armor should give the player the feeling of becoming stronger and a sense of progression. Armors should feel more powerfull as they have better stats. Take for example the next image of an armor chest:
+
+(Include image)
+
+## Color palette
+
+We must give the player a sense of an RPG adventure game, with some elements and coulours that remind of it. For the color palette, check the following:
+
+
+
+
+
+
