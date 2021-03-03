@@ -82,7 +82,7 @@ It will have 3 columns: "To Do", "In Progress" and "Done".
 
 ## Risk and Contingency List
 
-| Risk Event |   Impact   | Contingency Plan |
+| RISK EVENT |   IMPACT   | CONTINGENCY PLAN |
 | :---: | :---: | :---: |
 | Member leaves the project | High | Reschedule and reorganizate all the tasks |
 | Low morale in the team | Very High | Motivate the team with extra resources or a talk |
