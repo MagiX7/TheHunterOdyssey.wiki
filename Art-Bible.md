@@ -17,14 +17,14 @@ Our game assets are obtained from the internet, paid or free. The art should fol
 The player should be able to understand who the enemy is and the allys, so having a scenario that blends perfectly with the characters is a must.
 Scenarios, like the characters, have to be pixel style, with a cartoon feeling.
 
-![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_001.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_001.png)
 
 
 ##  Camera view 
 
 The game has to be seen from top view, with cheated perspective, that way the player can identify assets easily and feel more attracted to the characters. We decided to use this kind of approach so the player feels more attracted to the characters and the assets of the game, since it's a big part of our game, hooking the player using a good style and history.
 
-![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_003.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_003.png)
 
 ## Character palette
 
@@ -36,27 +36,27 @@ By doing and/or including new characters, the artist has to follow the next guid
 * Use a maximum of 4-6 color palette.
 * Heads are generally a little bit bigger than the body.
 
-![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_002.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_002.png)
 
 ## Armor style
 
 As a main asset in the game, armor should give the player the feeling of becoming stronger and a sense of progression. Armors should feel more powerfull as they have better stats, this way the player will understand easily that the armors are better or worse, as well as giving him a boosting feeling.
 Take for example the next image of an armor chest:
 
-![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_006.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_006.png)
 
 ## Color palette
 
 We must give the player a sense of an RPG adventure game, with some elements and coulours that remind of it. With this palette, we can make a more alive game, enjoyable to watch.
 For the color palette, check the following:
 
-![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_004.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_004.png)
 
 ## Typography 
 
 The main font of the game, used for text, names and such, has a retro look of a RPG game. The sharpened edges of the characters resemble the style of the game which is pixel art.
 
-(insert image) 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_007.png)
 
 
 
