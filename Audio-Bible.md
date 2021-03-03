@@ -1,1 +1,72 @@
-Audio Bible
+# AUDIO BIBLE
+
+## Music style
+
+The game audio it will be strongly influenced by medieval and fantasy style.
+
+## Implementation
+
+There will be a layer where we constantly play the background on loop, but it will change depending on the situation, for example the town, dungeon, fighting or boss fight.  
+
+As well as another layer where we play all type off sound effects when the player make any action as using abilities, moving, clicking on menus, etc.
+
+## Types of sounds
+
+### Ambience
+
+The background it will be medieval and calm music on the town or non-threatening situations, more misterious and dark in dungeons, and frenetic and wild while fighting.
+
+### Interactions
+
+Every action the player do in-game it will have a sound effect, for example, atacking, hurting, moving, interact with parts of the map, entering zones, etc.
+
+### UI
+
+Each UI element it will have a FX and it will be played every time the player interact with them (Clicking, hovering, selecting, etc).
+
+### Dialogue
+
+The dialogues it will have also a sound effect, a repetitive and short sound like the NPC is talking but actually not saying anything beacuse all the information is going to be on text.
+
+## Inspiration and references
+
+We are inpired by a lot of games, but not only from RPG, and also from some films.
+
+Some exaples are: Pokemon, Final Fantasy, Uncharted, The last of Us, Monster Hunter, Lord of the rings and Zelda.
+
+## Technology
+
+### Format
+
+* Music: **.ogg** format.
+* Sound Effects: **.wav** format.
+
+All the audios it will be created or modified, if needed, with Audacity.
+
+_*Audacity: free tool used to create or modify audios easily._
+
+## Samples
+
+### Ambient
+
+Some musics and themes are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20Files/Audio%20Bible/Music)
+
+### Entities
+
+Some FX are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20Files/Audio%20Bible/FX/Entities)
+
+### Interactuable elements
+
+{To be recorded or selected}
+
+### UI
+
+{To be recorded or selected}
+
+## Music license
+
+_boss_theme_1, boss_theme_2, credits_theme, fight_theme_2, fignt_theme_1 and win_ are from http://abstractionmusic.bandcamp.com/ downloaded on https://tallbeard.itch.io/three-red-hearts-prepare-to-dev
+
+_dungeon_theme_1, dungeon_theme_2, final_boss_theme, game_over, intro_theme, village_theme_1 and village_theme_2_ are from https://svl.itch.io/rpg-music-pack-svl
+
+All FX are from https://kronbits.itch.io/freesfx
