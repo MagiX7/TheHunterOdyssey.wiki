@@ -64,6 +64,6 @@ The main font of the game, used for text, names and such, has a retro look of a 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_007.png)
 
 
-
+[Return Home](https://github.com/MagiX7/Project-II/wiki)
 
 
