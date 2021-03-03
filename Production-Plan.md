@@ -22,10 +22,11 @@
 
 ### Sprints
 
-- **Duration**: One week per sprint, so we can remember easier which is the project state.
+- **Duration**: One week per sprint, so we can remember easier what is the project state.
 - **One meet per week** will take place each Friday at 16:00 pm GMT+1. They will last around 10 or 15 minutes.
 - **During the week**, we will need to communicate among us in order to implement new features that needed the work from another department.
-
+We will be using **Github Projects**, in order to track and organize the multiple tasks and see how the project is progressing.
+It will have 3 columns: "To Do", "In Progress" and "Done".
 
 ### Milestones
 
