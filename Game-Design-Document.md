@@ -69,3 +69,9 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 |  |  |
 
 ## Quests
+
+
+
+
+[Return Home](https://github.com/MagiX7/Project-II/wiki)
+
