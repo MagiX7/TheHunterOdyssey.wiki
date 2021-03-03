@@ -52,7 +52,11 @@ For the color palette, check the following:
 
 ![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_004.png)
 
+## Typography 
 
+The main font of the game, used for text, names and such, has a retro look of a RPG game. The sharpened edges of the characters resemble the style of the game which is pixel art.
+
+(insert image) 
 
 
 
