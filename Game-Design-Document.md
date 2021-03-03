@@ -19,6 +19,18 @@
 
 ## Narrative Structure
 
+-ORIENTATION (BEGINNING):
+
+The protagonist is a bounty hunter who arrives in a town after hearing the news that paralyzed the kingdom, the prince was kidnapped by an ancient monster and is holding him in the dungeons, the king has made it known throughout the kingdom that he who frees his son will have the greatest reward ever seen in history, the protagonist is willing to put his life in danger to complete the mission and be the richest man in the known world.
+
+-COMPLICATION AND EVENTS (MIDDLE):
+
+The protagonist, after preparing in the town, goes to the great dungeon, but on the way he is stopped by a group of people made up of a thief and two magicians, in the conversation they comment that hundreds of people have tried to complete the mission without success. and that none of them has returned alive, they also tell him that his team is missing a warrior and they offer him to join the team, at which point the protagonist must decide whether to accept or not.
+
+-RESOLUTION (ENDING):
+
+When they are ready, the protagonists will enter the dungeon together to fulfill their mission and they will realize that they have been trapped, in order to reach the final show they must complete various puzzles, missions, defeat enemies that are in the dungeon, get keys and go unlocking new areas to reach the final monster, and save the prince.
+
 ## Controls
 
 -[W] Move Forward
