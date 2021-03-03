@@ -91,3 +91,6 @@ It will have 3 columns: "To Do", "In Progress" and "Done".
 | PC from a member stops working | High | Try to get a laptop or redistributing his tasks momentarily |
 | Member can not work because personal stuff | Very High | Redistribute his work to the rest of the members |
 | One of the game pillars does not work, makes the game boring | Very High | Think a new game pillar or rewrite the actual game pillar to make it more fun |
+
+
+[Return Home](https://github.com/MagiX7/Project-II/wiki)
