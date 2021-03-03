@@ -22,9 +22,9 @@
 
 ### Sprints
 
-- Duration: One week per sprint, so we can remember easier which is the project state.
-- One meet per week will take place each Friday at 16:00 pm GMT+1. They will last around 10 or 15 minutes.
-- During the week, we will need to communicate among us in order to implement new features that needed the work from another department.
+- **Duration**: One week per sprint, so we can remember easier which is the project state.
+- **One meet per week** will take place each Friday at 16:00 pm GMT+1. They will last around 10 or 15 minutes.
+- **During the week**, we will need to communicate among us in order to implement new features that needed the work from another department.
 
 
 ### Milestones
