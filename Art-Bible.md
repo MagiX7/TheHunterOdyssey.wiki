@@ -26,7 +26,12 @@ The game has to be seen from top view, with cheated perspective, that way the pl
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_003.png)
 
-## Character palette
+## Characters
+
+The character spritesheets must follow the next guidelines:
+* The character spritesheets must be in PNG format, that way we have transparency.
+* The character spritesheets must follow the palette guidelines.
+* All character spritesheets must include the animations for the characters.
 
 The character palette should be made in a way that you can understand who the enemy is and your allys. Generally speaking, allys should have lighter colours and enemies, for the other side, more darker ones. 
 
