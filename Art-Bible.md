@@ -16,14 +16,14 @@ Our game assets are obtained from the internet, paid or free. The art should fol
 
 The player should be able to understand who the enemy is and the allys, so having a scenario that blends perfectly with the characters is a must.
 
-(Include image)
+![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_001.png)
 
 
 ##  Camera view 
 
 The game has to be seen from top view, with cheated perspective, that way the player can identify assets easily and feel more attracted to the characters.
 
-(Include image)
+![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_003.png)
 
 ## Character palette
 
@@ -35,17 +35,20 @@ By doing and/or including new characters, the artist has to follow the next guid
 * Use a maximum of 4-6 color palette.
 * Heads are generally a little bit bigger than the body.
 
-(Include image)
+![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_002.png)
 
 ## Armor style
 
 As a main asset in the game, armor should give the player the feeling of becoming stronger and a sense of progression. Armors should feel more powerfull as they have better stats. Take for example the next image of an armor chest:
 
-(Include image)
+![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_006.png)
 
 ## Color palette
 
 We must give the player a sense of an RPG adventure game, with some elements and coulours that remind of it. For the color palette, check the following:
+
+![](https://github.com/MagiX7/Project-II/blob/master/Images/Art%20Bible/art_bible_004.png)
+
 
 
 
