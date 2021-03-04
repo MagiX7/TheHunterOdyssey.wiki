@@ -1,5 +1,8 @@
 # Game Title
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Home/team_logo.png)
+
+
 ## Index
 
 1. [Game Design Document](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document)
