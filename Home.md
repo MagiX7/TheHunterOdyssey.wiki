@@ -25,7 +25,7 @@
     - Github account [**here**](https://github.com/unaidiaz)
 
 - **David Jesús González López**
-    - **Role**: Lead.
+    - **Role**: Lead
     - Github account [**here**](https://github.com/MagiX7)
 
 - **David Lira Martí**
