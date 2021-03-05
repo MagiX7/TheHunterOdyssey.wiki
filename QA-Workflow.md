@@ -14,22 +14,40 @@ The code was also adapted to the new tools we will be using, letting it ready fo
 
 ## Production (Vertical Slice & Alpha)
 
-The game production will start on **Monday, 15th March** just after the Concept Discovery delivery.
+The game production will start on **Monday, 15th March** just after the Concept Discovery delivery. Here we will begin to code and start making the game itself.
 
+Each Friday we will be doing a team meet up to see how everyone is doing with his tasks, and help those who need it.
+After every meet up, we will be testing a build to see if some bugs appeared.
 
 #### Workflow
+- **Weekly meet up** in order to see how others are going so far.
+- **Weekly build test** to ensure a high-quality final product.
+- **Emergency meet up** if a member is hard stuck with a task.
+
 
 ## Post-production (Gold)
-
+In this stage, we can not add more assets to the game. We will mainly focus on: polishing, testing, and fixing bugs.
 
 #### Workflow
+- **Weekly meet up** to see how each member is doing with his tasks.
+- **Daily releases** and test.
 
 ## Tools used
-In order to report the bugs, we will be using Github Issues. To create a new issue, press the green button to the right named "New Issue", add a title, and describe the bug as concrete as possible following the provided template. Also you can put a label to the issue in order to give more information to the team.
+
+### Bugs report
+In order to report bugs, we will be using Github Issues. To create a new issue, press the green button to the right named "New Issue", add a title, and describe the bug as concrete as possible following the provided template. Also you can put a label to the issue in order to give more information to the team.
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/QA%20Workflow/qa_issue.png)
 
 The template can be found [here.](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/bug_report_template.md) 
+
+### Performance analysis
+To see how optimal our project is, we will be using Optick (a.k.a Brofiler).
+
+Optick is a super-lightweight C++ profiler for Games.
+It provides access for all the necessary tools required for efficient performance analysis and optimization:
+instrumentation, switch-contexts, sampling, GPU counters.
+
 
 ## Deliveries
 ### External milestones
@@ -52,6 +70,7 @@ Before the delivery, one or two days, the game will be tested again in order to 
 After the weekly meet up on Fridays, we will test a build that was made the day before, in order to detect and fix bugs.
 This session will mainly consist in a game test by the QA with all the team reunited.
 
+## QA Process
 
 
 
