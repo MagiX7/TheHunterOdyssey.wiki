@@ -63,6 +63,25 @@ The main font of the game, used for text, names and such, has a retro look of a 
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_007.png)
 
+## References
+
+Our references are very wide. We did the research for multiple RPG games, and we decided that a stylized pixel art style is what we like the most. So we ended up with the conclusion that games such as GBA Zelda games, Crypt of the Necrodancer and Cadence of Hyrule. Also, Zelda games follow the theme of medieval age, with magic and the same type of assets, so it's a good reference to keep in mind while developing the art of the game. Here is our moodboard/references for better look.
+
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_005.png)
+
+## GUI references
+
+For the GUI references, we took games such as Zelda: The minish cap or crypt of the necrodancer, it follows a pixel art style and it's very informative for the player, also it doesn't disrupt the player from enjoying the game. The UI will follow a simple layout that helps the player understand his status, objects, etc...
+
+`insert image`
+
+## Scenario references
+
+For the scenario references, zelda: The minish cap is the perfect example of what we are seeking for. It's a top-down view with perspective, we can take example of this to put assets in our game world. 
+Zelda: The minish cap is a world where you have magic, weapons, items, etc... As Link, you travel to dungeons that have similar art style as the one we seek for, so it's perfect to build new assets or search for them.
+
+`Insert image`
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
 
