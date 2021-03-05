@@ -1,6 +1,6 @@
 # Art Bible
  
-### Index:
+## Index:
 1. [Art guidelines](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-guidelines)
 2. [Scenarios](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenarios)
 3. [Camera view](https://github.com/MagiX7/Project-II/wiki/Art-Bible#camera-view)
