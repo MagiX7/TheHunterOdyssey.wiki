@@ -69,7 +69,7 @@ Take for example the next image of an armor chest:
 Assets in the game have to follow the same guidelines as everything else: The assets have pixel art style, with very colorful colours, and easy to understand for the player.
 
 
-`insert image`
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_011.png)
 
 ## Color palette
 
