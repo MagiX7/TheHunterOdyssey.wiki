@@ -8,7 +8,7 @@ In the pre-production stage we made the videogame's documentation before startin
 
 The code was also adapted to the new tools we will be using, letting it ready for the production stage.
 
-#### Workflow
+### Workflow
 - **Two** meetings per week.
 -  Lead revises the tasks done so far.
 
@@ -19,7 +19,7 @@ The game production will start on **Monday, 15th March** just after the Concept 
 Each Friday we will be doing a team meet up to see how everyone is doing with his tasks, and help those who need it.
 After every meet up, we will be testing a build to see if some bugs appeared.
 
-#### Workflow
+### Workflow
 - **Weekly meet up** in order to see how others are going so far.
 - **Weekly build test** to ensure a high-quality final product.
 - **Emergency meet up** if a member is hard stuck with a task.
@@ -28,7 +28,7 @@ After every meet up, we will be testing a build to see if some bugs appeared.
 ## Post-production (Gold)
 In this stage, we can not add more assets to the game. We will mainly focus on: polishing, testing, and fixing bugs.
 
-#### Workflow
+### Workflow
 - **Weekly meet up** to see how each member is doing with his tasks.
 - **Daily releases** and test.
 
@@ -48,6 +48,7 @@ Optick is a super-lightweight C++ profiler for Games.
 It provides access for all the necessary tools required for efficient performance analysis and optimization:
 instrumentation, switch-contexts, sampling, GPU counters.
 
+Check the Technical Design Document for more info.
 
 ## Deliveries
 ### External milestones
