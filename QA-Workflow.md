@@ -12,9 +12,18 @@ The template can be found [here.](https://github.com/MagiX7/Project-II/blob/mast
 ## Deliveries
 ### External milestones
 
-A week and a half before the delivery, the team will specially focus into solving bugs. The QA master will test the game with all the team watching him. After that, if some bugs appeared, we will have a week and a half to fix them.
+A week before the delivery, the team will specially focus into solving bugs. The QA master will test the game with all the team watching him. After that, if some bugs appeared, we will have a week to fix them.
 
 Before the delivery, one or two days, the game will be tested again in order to ensure all the bugs were solved.
+
+* **Vertical Slice** deliver: **18th April**
+    - The first QA test will be done in **12nd April**. Second one will be done in **16th April**.
+
+* **Alpha** deliver: **16th May**
+    - The first QA test will be done in **10th May**. Second one will be done in **14th May**.
+
+* **Gold** deliver: **3rd June**
+    - The first QA test will be done in **27th May**. Second one will be done in **1st June**.
 
 ### Internal milestones
 
