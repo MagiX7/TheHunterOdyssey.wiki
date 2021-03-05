@@ -7,6 +7,8 @@ In order to report the bugs, we will be using Github Issues. To create a new iss
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/QA%20Workflow/qa_issue.png)
 
+The template can be found [here.](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/bug_report_template.md) 
+
 ## Deliveries
 ### External milestones
 
