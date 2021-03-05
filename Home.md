@@ -1,7 +1,7 @@
 # Game Title
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Home/team_logo.png)
-> Logo of the company
+> Company logo
 
 ## Index
 
