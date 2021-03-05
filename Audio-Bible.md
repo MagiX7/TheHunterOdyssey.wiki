@@ -1,5 +1,15 @@
 # AUDIO BIBLE
 
+## Index
+
+1. [Music style](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-style)
+2. [Implementation](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#implementation)
+3. [Types of sounds](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#types-of-sounds)
+4. [Inspiration and references](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#inspiration-and-references)
+5. [Technology](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#technology)
+6. [Samples](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#samples)
+7. [Music licenses](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-licenses)
+
 ## Music style
 
 The game audio it will be strongly influenced by medieval and fantasy style.
@@ -63,7 +73,7 @@ Some FX are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20
 
 {To be recorded or selected}
 
-## Music license
+## Music licenses
 
 _boss_theme_1, boss_theme_2, credits_theme, fight_theme_2, fignt_theme_1 and win_ are from http://abstractionmusic.bandcamp.com/ downloaded on https://tallbeard.itch.io/three-red-hearts-prepare-to-dev
 
