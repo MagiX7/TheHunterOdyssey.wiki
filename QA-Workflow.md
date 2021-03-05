@@ -5,6 +5,8 @@ We will be explaining the tools for reporting bugs, methods, ... to ensure that 
 ## Tools used
 In order to report the bugs, we will be using Github Issues. To create a new issue, press the green button to the right named "New Issue", add a title, and describe the bug as concrete as possible following the provided template. Also you can put a label to the issue in order to give more information to the team.
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/QA%20Workflow/qa_issue.png)
+
 ## Deliveries
 ### External milestones
 
