@@ -1,6 +1,6 @@
 # QA Workflow
 In this page we will explain the different steps we will follow in order to fix a bug.
-We will be explaining the tools for reporting bugs, methods, ... to ensure that the final result is a high-quality product with a solid code.
+We will be explaining the tools for reporting bugs, methods, all production stages workflow, software to be used, milestone delivery protocol, QA process and bug properties to ensure that the final result is a high-quality product with a solid code.
 
 ## Pre-production (Concept Discovery)
 In the pre-production stage we made the videogame's documentation before starting coding. We had a good idea and started to plan it, polished it and prepared a pitch to convince the investors.
