@@ -10,7 +10,7 @@
 
     - [Concept Discovery](https://github.com/MagiX7/Project-II/wiki/Production-Plan#concept-discovery-14th-march)
     
-    - [Vertical Slice](https://github.com/MagiX7/Project-II/wiki/Production-Plan#vertical-slice)
+    - [Vertical Slice](https://github.com/MagiX7/Project-II/wiki/Production-Plan#vertical-slice-18th-april)
   
     - [Alpha](https://github.com/MagiX7/Project-II/wiki/Production-Plan#alpha-16th-may)
   
@@ -41,7 +41,7 @@ It will have 3 columns: "To Do", "In Progress" and "Done".
 - QA Workflow
 - Pitch
 
-#### Vertical Slice
+#### Vertical Slice (18th April)
 
 - Sprites/Animation
 - Specific audio for each screen and feedback
