@@ -2,17 +2,18 @@
  
 ### Index:
 1. [Art guidelines](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-guidelines)
-2. Scenarios
-3. Camera view
-4. Characters
-5. Armor style
-6. Assets
-7. Color palette
-8. Typography
-9. References
-10. GUI references
-11. Scenario references
-12. Character references
+2. [Scenarios](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenarios)
+3. [Camera view](https://github.com/MagiX7/Project-II/wiki/Art-Bible#camera-view)
+4. [Characters](https://github.com/MagiX7/Project-II/wiki/Art-Bible#characters)
+5. [Armor style](https://github.com/MagiX7/Project-II/wiki/Art-Bible#armor-style)
+6. [Assets](https://github.com/MagiX7/Project-II/wiki/Art-Bible#assets)
+7. [Color palette](https://github.com/MagiX7/Project-II/wiki/Art-Bible#color-palette)
+8. [Typography](https://github.com/MagiX7/Project-II/wiki/Art-Bible#typography)
+9. [References](https://github.com/MagiX7/Project-II/wiki/Art-Bible#references)
+10. [GUI references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#gui-references)
+11. [Scenario references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenario-references)
+12. [Character references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#character-references)
+***
 
 ## Art Guidelines
 
