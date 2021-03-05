@@ -4,7 +4,7 @@
 - [Production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#production-vertical-slice--alpha)
 - [Post-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#post-production-gold)
 - [Tools used](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#tools-used)
-- [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#milestiones)
+- [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#milestones)
 - [QA Process](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-process)
 
 
@@ -60,7 +60,7 @@ instrumentation, switch-contexts, sampling, GPU counters.
 
 Check the Technical Design Document for more info.
 
-## Milestiones
+## Milestones
 ### External milestones
 
 A week before the delivery, the team will specially focus into solving bugs. The QA master will test the game with all the team watching him. After that, if some bugs appeared, we will have a week to fix them.
