@@ -81,14 +81,14 @@ Our references are very wide. We did the research for multiple RPG games, and we
 
 For the GUI references, we took games such as Zelda: The minish cap or crypt of the necrodancer, it follows a pixel art style and it's very informative for the player, also it doesn't disrupt the player from enjoying the game. The UI will follow a simple layout that helps the player understand his status, objects, etc...
 
-`insert image`
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_009.jpg)
 
 ## Scenario references
 
 For the scenario references, zelda: The minish cap is the perfect example of what we are seeking for. It's a top-down view with perspective, we can take example of this to put assets in our game world. 
 Zelda: The minish cap is a world where you have magic, weapons, items, etc... As Link, you travel to dungeons that have similar art style as the one we seek for, so it's perfect to build new assets or search for them.
 
-`Insert image`
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_008.jpg)
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
 
