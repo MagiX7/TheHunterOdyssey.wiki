@@ -1,5 +1,18 @@
 # Art Bible
  
+### Index:
+1. [Art guidelines](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-guidelines)
+2. Scenarios
+3. Camera view
+4. Characters
+5. Armor style
+6. Assets
+7. Color palette
+8. Typography
+9. References
+10. GUI references
+11. Scenario references
+12. Character references
 
 ## Art Guidelines
 
