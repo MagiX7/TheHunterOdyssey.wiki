@@ -72,8 +72,7 @@ This session will mainly consist in a game test by the QA with all the team reun
 
 ## QA Process
 
-
-
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/QA%20Workflow/qa_process.png)
 
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
