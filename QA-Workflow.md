@@ -1,3 +1,13 @@
+# Index
+- [QA Workflow](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-workflow)
+- [Pre-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#pre-production-concept-discovery)
+- [Production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#production-vertical-slice--alpha)
+- [Post-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#post-production-gold)
+- [Tools used](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#tools-used)
+- [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#deliveries)
+- [QA Process](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-process)
+
+
 # QA Workflow
 In this page we will explain the different steps we will follow in order to fix a bug.
 We will be explaining the tools for reporting bugs, methods, all production stages workflow, software to be used, milestone delivery protocol, QA process and bug properties to ensure that the final result is a high-quality product with a solid code.
@@ -50,7 +60,7 @@ instrumentation, switch-contexts, sampling, GPU counters.
 
 Check the Technical Design Document for more info.
 
-## Deliveries
+## Milestiones
 ### External milestones
 
 A week before the delivery, the team will specially focus into solving bugs. The QA master will test the game with all the team watching him. After that, if some bugs appeared, we will have a week to fix them.
