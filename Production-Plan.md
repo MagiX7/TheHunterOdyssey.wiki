@@ -28,6 +28,8 @@
 We will be using **Github Projects**, in order to track and organize the multiple tasks and see how the project is progressing.
 It will have 3 columns: "To Do", "In Progress" and "Done".
 
+If you want to see more details, click [here](https://docs.google.com/spreadsheets/d/1mSviYnjy0yKY1oo7nwX8tC_E-Wz21iGWsXU0PPpK720/edit#gid=0)
+
 ### Milestones
 
 #### Concept Discovery (14th March)
