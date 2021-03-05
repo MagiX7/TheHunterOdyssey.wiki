@@ -4,7 +4,7 @@
 - [Production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#production-vertical-slice--alpha)
 - [Post-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#post-production-gold)
 - [Tools used](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#tools-used)
-- [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#deliveries)
+- [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#milestiones)
 - [QA Process](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-process)
 
 
