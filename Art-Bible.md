@@ -117,6 +117,7 @@ Since our game has different classes, such as a mage, a knight, etc... We have c
 
 > Final fantasy VI
 
+[Return to index](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-bible)
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
 
 
