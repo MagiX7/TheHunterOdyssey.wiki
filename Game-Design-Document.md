@@ -55,6 +55,8 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 ## Artificial Intelligence
 
+To create artificial intelligence we will use a state machine, that is, we will assign a defined state to the NPCs to perform certain actions and if a series of conditions are met, state and actions will be changed.In battles, artificial intelligence will take into account player and enemy life and will choose one attack or another depending on whether he should win the battle or if he should lose it.
+
 ## Buildings
 
 ## Items Stats
