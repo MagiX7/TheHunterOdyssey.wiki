@@ -50,6 +50,13 @@ Take for example the next image of an armor chest:
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_006.png)
 
+## Assets
+
+Assets in the game have to follow the same guidelines as everything else: The assets have pixel art style, with very colorful colours, and easy to understand for the player.
+
+
+`insert image`
+
 ## Color palette
 
 We must give the player a sense of an RPG adventure game, with some elements and coulours that remind of it. With this palette, we can make a more alive game, enjoyable to watch.
