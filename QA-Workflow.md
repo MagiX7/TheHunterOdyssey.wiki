@@ -2,6 +2,26 @@
 In this page we will explain the different steps we will follow in order to fix a bug.
 We will be explaining the tools for reporting bugs, methods, ... to ensure that the final result is a high-quality product with a solid code.
 
+## Pre-production (Concept Discovery)
+In the pre-production stage we made the videogame's documentation before starting coding. We had a good idea and started to plan it, polished it and prepared a pitch to convince the investors.
+
+The code was also adapted to the new tools we will be using, letting it ready for the production stage.
+
+#### Workflow
+- **Two** meetings per week.
+-  Lead revises the tasks done so far.
+
+## Production (Vertical Slice & Alpha)
+
+
+#### Workflow
+
+## Post-production (Gold)
+
+
+
+#### Workflow
+
 ## Tools used
 In order to report the bugs, we will be using Github Issues. To create a new issue, press the green button to the right named "New Issue", add a title, and describe the bug as concrete as possible following the provided template. Also you can put a label to the issue in order to give more information to the team.
 
