@@ -83,12 +83,25 @@ For the GUI references, we took games such as Zelda: The minish cap or crypt of 
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_009.jpg)
 
+> Crypt of the necrodancer
+
+
 ## Scenario references
 
 For the scenario references, zelda: The minish cap is the perfect example of what we are seeking for. It's a top-down view with perspective, we can take example of this to put assets in our game world. 
 Zelda: The minish cap is a world where you have magic, weapons, items, etc... As Link, you travel to dungeons that have similar art style as the one we seek for, so it's perfect to build new assets or search for them.
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_008.jpg)
+
+> Zelda: The minish cap
+
+## Character references
+
+Since our game has different classes, such as a mage, a knight, etc... We have choosen games like older final fantasy games that have the same style as ours, that way we can take it as a reference if we need to add multiple characters or create them. Final fantasy uses our same color palette or very similar and the same type of proportions.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_010.jpg)
+
+> Final fantasy VI
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
 
