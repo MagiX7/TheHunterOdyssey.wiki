@@ -34,53 +34,54 @@ If you want to see more details, click [here](https://docs.google.com/spreadshee
 
 #### Concept Discovery (14th March)
 
-- Game Design Document
-- Tech Design Document
-- Production Plan
-- GUI Design Document
-- Art Bible
-- Audio Bible
-- QA Workflow
-- Pitch
+- Game Design Document.
+- Tech Design Document.
+- Production Plan.
+- GUI Design Document.
+- Art Bible.
+- Audio Bible.
+- QA Workflow.
+- Pitch.
+- Adapting code to EASTL.
+- Including Optick profiler into the project.
 
 #### Vertical Slice (18th April)
 
-- Sprites/Animation
-- Specific audio for each screen and feedback
-- Player movement and abilities
-- Load and Save from/to external file
-- UI menus
-- Town map
-- Player, NPCs and dialogs
-- Support keyboard and gamepad inputs
-- 3 types of enemies 
-- Turn-based combat
-- Adapting code to EASTL
+- Sprites/Animation.
+- Specific audio for each screen and feedback.
+- Player movement and abilities.
+- Load and Save from/to external file.
+- UI menus.
+- Town map.
+- Player, NPCs and dialogs.
+- Support keyboard and gamepad inputs.
+- 3 types of enemies.
+- Turn-based combat.
 
 #### Alpha (16th May)
 
-- Screens and battle transitions
-- Load assets from a ZIP file
-- Logo and title animations
-- Options Screen
-- Dungeon map
-- Items
-- Quests
-- Game FX sounds
-- Stats menu
-- Audio feedback for battle screen
-- Ending screen
+- Screens and battle transitions.
+- Load assets from a ZIP file.
+- Logo and title animations.
+- Options Screen.
+- Dungeon map.
+- Items.
+- Quests.
+- Game FX sounds.
+- Stats menu.
+- Audio feedback for battle screen.
+- Ending screen.
 
 #### Gold (3rd June)
 
-- UI animations
-- Webpage
-- Trailer
-- Game installer
-- Gamepad configuration
-- Menu animations
-- Audio feedback
-- Particle system
+- UI animations.
+- Webpage.
+- Trailer.
+- Game installer.
+- Gamepad configuration.
+- Menu animations.
+- Audio feedback.
+- Particle system.
 
 ## Risk and Contingency List
 
