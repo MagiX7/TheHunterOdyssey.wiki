@@ -97,6 +97,7 @@ The master branch will be where all the game releases will be, before any releas
 Our game will be executed at 1280x720 pixels of resolution, and the tiles we’re going to use have a size of 16x16. The camera we are using is the “Top-Down” seen in perspective. The Top-Down camera consists on seeing the scene over the characters, but with some perspective. The visual style of the game is Pixel Art.
 
 ### Audio
+The game audio will have 2 channels to display 2 different layers of audio, one for background music and the other for audio effects. The format files will be _.ogg_ for background and _.wav_ for FX. The audio style of the game will be medieval and fantasy.
 
 ### Artificial intelligence
 Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is to say, we will assign the NPCs a defined state to perform certain actions and if a series of conditions are met, the state and actions will change. In battles, artificial intelligence will take into account the life of the player and the enemy and will choose one attack or another depending on whether it should win the battle or if it should lose it.
