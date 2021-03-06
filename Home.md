@@ -39,5 +39,5 @@
     - **Role**: 
     - Github account [**here**](https://github.com/Chuchocoronel)
 - **Lucas Pérez García**
-    - **Role**: 
+    - **Role**: Coder
     - Github account [**here**](https://github.com/LucasPG14)
