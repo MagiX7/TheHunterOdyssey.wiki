@@ -1,4 +1,196 @@
-Tech Design Document
+# Tech Design Document
 
+## Index
+
+- Game overview
+  - Game summary
+  - Platform target
+- Development overview
+  - Development team
+  - Development environment
+  - Github branching
+- Technical features
+  - Technical requirements
+  - Module architecture
+  - Game flow
+  - Graphics
+  - Audio
+  - Artificial intelligence
+  - Physics
+  - Data management
+- Naming conventions
+  - Code
+  - Files and directories
+    - XML
+    - UML
+- Technical risk
+- External libraries
+  - EASTL
+  - SDL
+  - PhysFS
+  - Optick
+
+## Game overview
+
+### Game summary
+The Hunter Odyssey is our RPG turn-based video game based on the roots of the genre. In that experience, you are a bounty hunter who has heard rumors about the prince from the most important region of the country, who is supposedly kidnapped by a majestuous monster. So, you decide to visit that famous place, with the objective of discovering all the secrets around this case.
+
+### Platform target
+The Hunter Odyssey will be released exclusively on PC. The game will let the players play with Keyboard, and also with Gamepad. The minimum requirements of your PC to play at 60 fps with a resolution of 1280x720 pixels are the next ones:
+
+| Hardware | Requirements |
+|--|--|
+| CPU | Intel i3 6300U, 3.7GHz |
+| GPU | Integrated |
+| RAM | 512MB |
+| Free disk space | 1GB |
+| SO | Windows 10 |
+
+## Development overview
+### Development team
+-David Jesús González: Is the Lead of the group, he will work a little on all the different aspects of the development. But over all, he will code.
+-Adrián Aroca: He will be coder and he will also help David with design Tasks. But actually, he will help all the teammates when they need some help.
+-Oriol Bernal: Is the main artist of the game. He is the one who will take the art decisions.
+-Carlos Megía: Is the audio designer of the game, he will choose the soundtrack of the different areas of the game, the sound effects, and the ui effects on the menu and character dialogue.
+-David Lira: Is the designer of the game, he will create the map, items and their stats, characters abilities, puzzles design, etc.
+-Unai Díaz: He will be coder and he will also write the story of the game in collaboration with the other teammates.
+-Lucas Pérez: He will be coder and he will also design the UI collaborating with the main artist.
+
+### Development environment
+This video game will be developed in C++, using the external libraries EASTL, SDL and PhysFS.
+
+#### Software development
+We will use Visual Studio Enterprise 2019 v16.7.5 (Coding and Building) Tiled (Design), Photoshop (Art), and Google Drive Docs (Documentation).
+
+#### Hardware development
+| Hardware | Requirements |
+|----------|--------------|
+| CPU | 1.8GHz or faster processor |
+| GPU | - |
+| RAM | 2GB(minimum) - 8GB(recommended) |
+| Free disk space |  |
+| SO | Windows 7, 8.1, 10 |
+
+### Github branching
+We will have 3 different types of branches, the development one, the bug fixes one, and the master one.
+
+The development branch will be the biggest branch, it will be used for creating new features in the game and all the development related pushes. This branch can be divided when implementing different features at the same time.
+
+The bug fixes branch will be exclusively for the bugs fixes of the game and it will be more used before the master branch release.
+
+The master branch will be where all the game releases will be, before any release we will check if all of the features work as expected, all the important bugs are fixed and more importantly, there are no crashes.
+
+## Technical features
+### Technical requirements
+- RPG Turn-Based combat
+- Enemies AI
+- Animations
+- Particles system
+- Pathfinding
+- Dialogues system
+
+### Module architecture
+
+### Game flow
+
+### Graphics
+Our game will be executed at 1280x720 pixels of resolution, and the tiles we’re going to use have a size of 16x16. The camera we are using is the “Top-Down” seen in perspective. The Top-Down camera consists on seeing the scene over the characters, but with some perspective. The visual style of the game is Pixel Art.
+
+### Audio
+
+### Artificial intelligence
+Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is to say, we will assign the NPCs a defined state to perform certain actions and if a series of conditions are met, the state and actions will change. In battles, artificial intelligence will take into account the life of the player and the enemy and will choose one attack or another depending on whether it should win the battle or if it should lose it.
+
+### Physics
+This game won’t have complex physics. It won’t be physics based on forces, the physics we’re going to implement are just colliders. The colliders we’ll implement are the next ones:
+  - Colliders of the limits of the world (interior and exterior).
+  - Colliders of the playable characters.
+  - Colliders of the items the player can take.
+  - Colliders for some puzzles
+
+### Data management
+Our team will use XML documents to save and load all the information required. The game will save information when the player wants to do it (before battles or entering dungeons). The game will load also when the player requests it.
+
+## Naming conventions
+
+### Code
+The game application is written in english using C++ language. To have a clear and consistent code, the workers must follow the next guidelines (the same we used in Development of Videogames):
+  - Variables (Local and Global)
+    - Use camelCase.
+    - Do not use underscore to separate words.
+  - Constants
+    - Use camelCase.
+    - Do not use underscore to separate words.
+  - Pointers
+    - MyType* pointer
+    - Use TitleCase
+  - float values
+  - Operator *
+    - value1 * value2
+  - Operator /
+    - value1 / value2
+  - Operator +
+    - value1 + value2
+  - Operator -
+    - value1 - value2
+  - Enum
+    - Use TitleCase
+  - Enum members
+    - Use ALL_CAPS
+  - Methods/Functions
+    - Use UpperCamelCase
+    - Do not use underscore to separate words.
+  - Classes
+    - Use UpperCamelCase
+    - Do not use underscore to separate words.
+  - Ternary operator
+    - condition ? result1 : result2
+  - Commenting
+    - If you need to comment code, make sure it’s easily understandable for other coworkers.
+  - Adding new files for classes
+    - To create new files, you need to create its respective header and the source file where you will include all the definitions for your class. This 
+    files must be stored inside the folder "Source".
+  - Tabs/Spaces
+    - We will use tabs to do the separation, instead of spaces.
+  - Brackets
+    - When defining a function, brackets have to be at the same level.
+  - TODOs
+    - If you need to warn your co-workers that something needs to be done, put a comment and include the word TODO, followed by the description of the 
+    code that needs to be done/fixed.
+    - Do not use #pragma comment to link libraries, instead, use the external dependencies and link them there.
+    - Macros, which are used with the #DEFINE, must be in capital letters, and for the macros you can use the underscore to separate them.
+
+### Files and directories
+-Directories have to be named using TitleCase.
+
+-Files, instead, have to be named using snake_case.
+
+-Do not use any space and/or special character in the files or directories.
+
+-Use descriptive names for the files. Reading the name of the file should be enough to understand what it is.
+
+
+#### XML
+-Elements, attributes and entities should be in camelCase in case you do not need to access stuff that has a different naming convention.
+
+-Elements must start with a letter or an underscore.
+
+
+#### UML
+
+## Technical risk
+
+## External libraries
+
+### EASTL
+EASTL is the Electronic Arts standard template library. It includes containers, algorithms and iterators for development. This library has high performance.
+
+### SDL
+SDL is a library designed to provide low level access to audio, keyboard, mouse, joystick and graphics hardware via OpenGL and direct3D.
+
+### PhysFS
+PhysFS is a library designed for decrypt files(.ZIP, .7Z, .ISO, .GRP, .PAK, .HOG, .MVL, .WAD, .VDF, .SLB).
+
+### Optick
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
