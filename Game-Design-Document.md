@@ -55,7 +55,7 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 ## Artificial Intelligence
 
-Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is to say, we will assign the NPCs a defined state to perform certain actions and if a series of conditions are met, the state will change. Actions. In battles, artificial intelligence will take into account the life of the player and the enemy and will choose one attack or another depending on whether it should win the battle or if it should lose it.
+Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is to say, we will assign the NPCs a defined state to perform certain actions and if a series of conditions are met, the state and actions will change. In battles, artificial intelligence will take into account the life of the player and the enemy and will choose one attack or another depending on whether it should win the battle or if it should lose it.
 
 ## Buildings
 
