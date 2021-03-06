@@ -78,6 +78,8 @@ The bug fixes branch will be exclusively for the bugs fixes of the game and it w
 
 The master branch will be where all the game releases will be, before any release we will check if all of the features work as expected, all the important bugs are fixed and more importantly, there are no crashes.
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_001.png)
+
 ## Technical features
 ### Technical requirements
 - RPG Turn-Based combat
@@ -114,49 +116,82 @@ Our team will use XML documents to save and load all the information required. T
 ### Code
 The game application is written in english using C++ language. To have a clear and consistent code, the workers must follow the next guidelines (the same we used in Development of Videogames):
   - Variables (Local and Global)
-    - Use camelCase.
-    - Do not use underscore to separate words.
+    - Use camelCase
+    - Do not use underscore to separate words
+    
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_002.png)
   - Constants
-    - Use camelCase.
-    - Do not use underscore to separate words.
+    - Use camelCase
+    - Do not use underscore to separate words
   - Pointers
     - MyType* pointer
     - Use TitleCase
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_003.png)
   - float values
+    - Always x.xf
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_004.png)
   - Operator *
     - value1 * value2
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_005.png)
   - Operator /
     - value1 / value2
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_006.png)
   - Operator +
     - value1 + value2
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_007.png)
   - Operator -
     - value1 - value2
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_008.png)
   - Enum
     - Use TitleCase
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_009.png)
   - Enum members
     - Use ALL_CAPS
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_010.png)
   - Methods/Functions
     - Use UpperCamelCase
     - Do not use underscore to separate words.
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_011.png)
   - Classes
     - Use UpperCamelCase
     - Do not use underscore to separate words.
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_012.png)
   - Ternary operator
     - condition ? result1 : result2
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_019.png)
   - Commenting
     - If you need to comment code, make sure it’s easily understandable for other coworkers.
   - Adding new files for classes
     - To create new files, you need to create its respective header and the source file where you will include all the definitions for your class. This 
     files must be stored inside the folder "Source".
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_013.png)
   - Tabs/Spaces
     - We will use tabs to do the separation, instead of spaces.
   - Brackets
     - When defining a function, brackets have to be at the same level.
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_014.png)
   - TODOs
     - If you need to warn your co-workers that something needs to be done, put a comment and include the word TODO, followed by the description of the 
     code that needs to be done/fixed.
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_015.png)
     - Do not use #pragma comment to link libraries, instead, use the external dependencies and link them there.
     - Macros, which are used with the #DEFINE, must be in capital letters, and for the macros you can use the underscore to separate them.
+
+    ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_016.png)
 
 ### Files and directories
 -Directories have to be named using TitleCase.
@@ -167,17 +202,19 @@ The game application is written in english using C++ language. To have a clear a
 
 -Use descriptive names for the files. Reading the name of the file should be enough to understand what it is.
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_017.png)
 
 #### XML
 -Elements, attributes and entities should be in camelCase in case you do not need to access stuff that has a different naming convention.
 
 -Elements must start with a letter or an underscore.
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_018.png)
 
 #### UML
 
 ## Technical risk
-- We never developed a RPG video game
+- We never developed a RPG video game.
 - We are using a new library for us, called EASTL (data management) and PhysFs (abstract access to archives), that may give us some knowledge problems. 
 - Multiple scene management.
 - GamePad implementation.
@@ -187,18 +224,22 @@ The game application is written in english using C++ language. To have a clear a
 - Let the player changing in real time between different playable characters
 - Make that our teammate follow us by using Pathfinding.
 
-
 ## External libraries
 
 ### EASTL
 EASTL is the Electronic Arts standard template library. It includes containers, algorithms and iterators for development. This library has high performance.
 
 ### SDL
-SDL is a library designed to provide low level access to audio, keyboard, mouse, joystick and graphics hardware via OpenGL and direct3D.
+SDL is a library designed to provide low level access to audio, keyboard, mouse, joystick and graphics hardware via OpenGL and direct3D. To visit the official website of SDL, click [**here**](https://www.libsdl.org/).
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_021.png)
 
 ### PhysFS
-PhysFS is a library designed for decrypt files(.ZIP, .7Z, .ISO, .GRP, .PAK, .HOG, .MVL, .WAD, .VDF, .SLB).
+PhysFS is a library designed for decrypt files(.ZIP, .7Z, .ISO, .GRP, .PAK, .HOG, .MVL, .WAD, .VDF, .SLB). To visit the official website of PhysFS, click [**here**](https://icculus.org/physfs/).
 
 ### Optick
+To visit the official website of Optick, click [**here**](https://optick.dev/).
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
