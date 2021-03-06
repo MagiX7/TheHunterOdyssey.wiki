@@ -2,33 +2,31 @@
 
 ## Index
 
-- Game overview
-  - Game summary
-  - Platform target
-- Development overview
-  - Development team
-  - Development environment
-  - Github branching
-- Technical features
-  - Technical requirements
-  - Module architecture
-  - Game flow
-  - Graphics
-  - Audio
-  - Artificial intelligence
-  - Physics
-  - Data management
-- Naming conventions
-  - Code
-  - Files and directories
-    - XML
-    - UML
-- Technical risk
-- External libraries
-  - EASTL
-  - SDL
-  - PhysFS
-  - Optick
+- [Game overview](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#game-overview)
+  - [Game summary](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#game-summary)
+  - [Platform target](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#platform-target)
+- [Development overview](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#development-overview)
+  - [Development team](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#development-team)
+  - [Development environment](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#development-environment)
+  - [Github branching](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#github-branching)
+- [Technical features](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#technical-features)
+  - [Technical requirements](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#technical-requirements)
+  - [Module architecture](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#module-architecture)
+  - [Game flow](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#game-flow)
+  - [Graphics](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#graphics)
+  - [Audio](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#audio)
+  - [Artificial intelligence](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#artificial-intelligence)
+  - [Physics](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#physics)
+  - [Data management](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#data-management)
+- [Naming conventions](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#naming-conventions)
+  - [Code](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#code)
+  - [Files and directories](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#files-and-directories)
+- [Technical risk](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#files-and-directories)
+- [External libraries](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#external-libraries)
+  - [EASTL](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#eastl)
+  - [SDL](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#sdl)
+  - [PhysFS](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#physfs)
+  - [Optick](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#optick)
 
 ## Game overview
 
@@ -179,6 +177,16 @@ The game application is written in english using C++ language. To have a clear a
 #### UML
 
 ## Technical risk
+- We never developed a RPG video game
+- We are using a new library for us, called EASTL (data management) and PhysFs (abstract access to archives), that may give us some knowledge problems. 
+- Multiple scene management.
+- GamePad implementation.
+- Controls remapping.
+- IA for the enemies during the battles
+- Dialogues systems
+- Let the player changing in real time between different playable characters
+- Make that our teammate follow us by using Pathfinding.
+
 
 ## External libraries
 
