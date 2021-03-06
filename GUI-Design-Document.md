@@ -4,7 +4,7 @@
 
 1. [Objective](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#objective)
 2. [Main menu](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#main-menu)
-3. [In-Game Interface](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#in-game-interface-(hud))
+3. [In-Game Interface](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#in-game-interface)
 4. [Pause menu](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#pause-menu)
 5. [Victory and defeat](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#victory-and-defeat-screen)
 
