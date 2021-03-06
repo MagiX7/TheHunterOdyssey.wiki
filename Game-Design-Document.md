@@ -43,6 +43,8 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 - [E] Open Inventory
 
+- [Left Click] Interact with objects
+
 ## Gameplay Features
 
 - Turn-based combat system
