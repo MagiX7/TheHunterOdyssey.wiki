@@ -39,7 +39,9 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 - [D] Move Right
 
-- [E] Open Menu
+- [ESC] Open Menu
+
+- [E] Open Inventory
 
 ## Gameplay Features
 
