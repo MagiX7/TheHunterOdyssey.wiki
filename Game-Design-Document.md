@@ -43,7 +43,7 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 - [E] Open Inventory
 
-- [Left Click] Interact with objects
+- [Left Click] Interact with objects and interact with the UI
 
 ## Gameplay Features
 
