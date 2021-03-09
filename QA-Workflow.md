@@ -1,5 +1,8 @@
+# QA Workflow
+In this page we will explain the different steps we will follow in order to fix a bug.
+We will be explaining the tools for reporting bugs, methods, all production stages workflow, software to be used, milestone delivery protocol, QA process and bug properties to ensure that the final result is a high-quality product with a solid code.
+
 # Index
-- [QA Workflow](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-workflow)
 - [Pre-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#pre-production-concept-discovery)
 - [Production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#production-vertical-slice--alpha)
 - [Post-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#post-production-gold)
@@ -7,10 +10,6 @@
 - [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#milestones)
 - [QA Process](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-process)
 
-
-# QA Workflow
-In this page we will explain the different steps we will follow in order to fix a bug.
-We will be explaining the tools for reporting bugs, methods, all production stages workflow, software to be used, milestone delivery protocol, QA process and bug properties to ensure that the final result is a high-quality product with a solid code.
 
 ## Pre-production (Concept Discovery)
 
@@ -58,7 +57,7 @@ Optick is a super-lightweight C++ profiler for Games.
 It provides access for all the necessary tools required for efficient performance analysis and optimization:
 instrumentation, switch-contexts, sampling, GPU counters.
 
-Check the Technical Design Document for more info.
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
 
 ## Milestones
 ### External milestones
