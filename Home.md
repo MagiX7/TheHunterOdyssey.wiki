@@ -1,19 +1,12 @@
 # The Hunter Odyssey
 
+The Hunter Odyssey is our RPG turn-based video game based on the roots of the genre. In that experience, you are a bounty hunter who has heard rumors about the prince from the most important region of the country, who is supposedly kidnapped by a majestuous monster. So, you decide to visit that famous place, with the objective of discovering all the secrets around this case.
+
+## About Us
+
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Home/team_logo.png)
-> Company logo
 
-## Index
-
-1. [Game Design Document](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document)
-2. [Tech Design Document](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document)
-3. [Production Plan](https://github.com/MagiX7/Project-II/wiki/Production-Plan)
-4. [GUI Design Document](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document)
-5. [Art Bible](https://github.com/MagiX7/Project-II/wiki/Art-Bible)
-6. [Audio Bible](https://github.com/MagiX7/Project-II/wiki/Audio-Bible)
-7. [QA Workflow](https://github.com/MagiX7/Project-II/wiki/QA-Workflow)
-
-## Contributors 
+Full Studios is formed by seven students of the Bachelor's degree in Video Game Design and Development. Here you have all the information about each student, such as his role at the team and also a link to their social media accounts:
 
 - **Adrián Aroca Mascaraque**
     - **Role**: 
@@ -41,3 +34,13 @@
 - **Lucas Pérez García**
     - **Role**: Coder
     - Github account [**here**](https://github.com/LucasPG14)
+
+## Index
+
+1. [Game Design Document](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document)
+2. [Tech Design Document](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document)
+3. [Production Plan](https://github.com/MagiX7/Project-II/wiki/Production-Plan)
+4. [GUI Design Document](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document)
+5. [Art Bible](https://github.com/MagiX7/Project-II/wiki/Art-Bible)
+6. [Audio Bible](https://github.com/MagiX7/Project-II/wiki/Audio-Bible)
+7. [QA Workflow](https://github.com/MagiX7/Project-II/wiki/QA-Workflow)
