@@ -223,22 +223,32 @@ The game application is written in english using C++ language. To have a clear a
 - IA for the enemies during the battles
 - Dialogues systems
 - Let the player changing in real time between different playable characters
-- Make that our teammate follow us by using Pathfinding.
+- Make that our teammate follow us by using pathfinding.
 
 ## External libraries
 
 ### EASTL
-EASTL is the Electronic Arts standard template library. It includes containers, algorithms and iterators for development. This library has high performance.
+EASTL is the Electronic Arts standard template library. It includes containers, algorithms and iterators for development. This library has high performance. 
+
+To visit the EASTL official website, click [**here**](https://eastl.docsforge.com/master/getting-started/).
+
+To download the EASTL library, click [**here**](https://github.com/electronicarts/EASTL).
 
 ### SDL
-SDL is a library designed to provide low level access to audio, keyboard, mouse, joystick and graphics hardware via OpenGL and direct3D. To visit the official website of SDL, click [**here**](https://www.libsdl.org/).
+SDL is a library designed to provide low level access to audio, keyboard, mouse, joystick and graphics hardware via OpenGL and direct3D. 
+
+To visit the official website of SDL, click [**here**](https://www.libsdl.org/).
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_021.png)
 
 ### PhysFS
-PhysFS is a library designed for decrypt files(.ZIP, .7Z, .ISO, .GRP, .PAK, .HOG, .MVL, .WAD, .VDF, .SLB). To visit the official website of PhysFS, click [**here**](https://icculus.org/physfs/).
+PhysFS is a library designed for decrypt files(.ZIP, .7Z, .ISO, .GRP, .PAK, .HOG, .MVL, .WAD, .VDF, .SLB). 
+
+To visit the official website of PhysFS, click [**here**](https://icculus.org/physfs/).
 
 ### Optick
+Optick is a super-lightweight C++ profiler for games. It provides access for all the necessary tools required for efficient performance analysis and optimization: instrumentation, switch-contexts, sampling, GPU counters. 
+
 To visit the official website of Optick, click [**here**](https://optick.dev/).
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
