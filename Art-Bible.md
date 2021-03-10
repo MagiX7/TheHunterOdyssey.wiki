@@ -6,7 +6,7 @@
 * [Camera view](https://github.com/MagiX7/Project-II/wiki/Art-Bible#camera-view)
 * [Characters](https://github.com/MagiX7/Project-II/wiki/Art-Bible#characters)
 * [Armor style](https://github.com/MagiX7/Project-II/wiki/Art-Bible#armor-style)
-* [Assets](https://github.com/MagiX7/Project-II/wiki/Art-Bible#assets)
+* [Items](https://github.com/MagiX7/Project-II/wiki/Art-Bible#assets)
 * [Color palette](https://github.com/MagiX7/Project-II/wiki/Art-Bible#color-palette)
 * [Typography](https://github.com/MagiX7/Project-II/wiki/Art-Bible#typography)
 * [References](https://github.com/MagiX7/Project-II/wiki/Art-Bible#references)
@@ -64,9 +64,9 @@ Take for example the next image of an armor chest:
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_006.png)
 
-## Assets
+## Items
 
-Assets in the game have to follow the same guidelines as everything else: The assets have pixel art style, with very colorful colours, and easy to understand for the player.
+Items in the game have to follow the same guidelines as everything else: The items have pixel art style, with very colorful colours, and easy to understand for the player.
 
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_011.png)
@@ -116,6 +116,10 @@ Since our game has different classes, such as a mage, a knight, etc... We have c
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_010.jpg)
 
 > Final fantasy VI
+
+## Link to assets
+
+
 
 [Return to index](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-bible)
 
