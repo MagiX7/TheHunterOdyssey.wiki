@@ -13,7 +13,7 @@
 * [GUI references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#gui-references)
 * [Scenario references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenario-references)
 * [Character references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#character-references)
-* [Assets and source](https://github.com/MagiX7/Project-II/wiki/Art-Bible#assets-and-links)
+* [Assets and source](https://github.com/MagiX7/Project-II/wiki/Art-Bible#assets-and-source)
 ***
 
 ## Art Guidelines
