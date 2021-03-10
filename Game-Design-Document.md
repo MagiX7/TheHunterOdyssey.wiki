@@ -64,7 +64,23 @@ The dungeon map is below, as you can see there are different main areas that can
 
 ## Artificial Intelligence
 
-Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is to say, we will assign the NPCs a defined state to perform certain actions and if a series of conditions are met, the state and actions will change. In battles, artificial intelligence will take into account the life of the player and the enemy and will choose one attack or another depending on whether it should win the battle or if it should lose it.
+Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is, we will assign the NPCs a defined state to perform certain actions if a series of conditions are met and depending on the characteristics of each enemy to be defined below. In the game there will be 3 enemies that the player must defeat plus the final boss. These are the characteristics of each enemy
+
+- First enemy:
+
+This first enemy will have very high life points and a very small ability to do damage with his attacks, that is, his attacks do little damage. In this case, artificial intelligence will have to make its decisions prioritizing attacks over all other actions, bearing in mind that the decisions to protect itself or to try to dodge the player's attacks will have a lot of life, and in this case its decisions they will be based mainly on attacking and trying to do as much damage as possible.
+
+- Second enemy:
+
+The second enemy will be the opposite of the previous one in this case it will have few life points, but a very powerful attack, in this way the AI ​​will make its decisions prioritizing the defenses of the player's attack and attacking from time to time doing a lot of damage to the player, This enemy will give more value to the decisions to defend himself because he has little life, and will give less importance to the attacks because theirs are very powerful, all this will vary according to the life of the enemy and the player, because if the player has little life the attack will be prioritized to defeat him
+
+- Third enemy:
+
+In this case the enemy will be balanced in terms of defense and attack but will be very agile dodging the player's attacks, the AI ​​of this enemy will focus on dodging attacks and making quick attacks on the player, having this agility the AI ​​will give it more importance to the actions of dodging and moving through the terrain and will make fewer decisions of attack or defense, always subject to variations according to the state of the player's life
+
+- Final boss:
+
+The final boss will be a combination of all the previous ones, it will have many life points, a very powerful attack and a lot of agility, in this case the AI ​​will not have preferences over any action because the enemy is very equipped with defense and attack, it will only have preferences according to his own state or that of the player, if the enemy is about to die it will prioritize the defense and if the AI ​​detects that the player is about to die it will prioritize the attack.
 
 ## Buildings
 
