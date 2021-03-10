@@ -106,6 +106,7 @@ First of all, we have a main Module, called App, that will let us manage all the
 - Render: The module render is the module that creates a 2D rendering context, this is what helps us see all the elements of the game, such as the player, the enemies, objects, maps, etc...
 
 ### Game flow
+Scheme of a simple Game Loop
 
 ### Graphics
 Our game will be executed at 1280x720 pixels of resolution, and the tiles we’re going to use have a size of 16x16. The camera we are using is the “Top-Down” seen in perspective. The Top-Down camera consists on seeing the scene over the characters, but with some perspective. The visual style of the game is Pixel Art.
