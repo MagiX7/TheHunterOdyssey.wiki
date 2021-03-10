@@ -70,14 +70,14 @@ Of the four types of artificial intelligence that exist, we will use the most ba
 
 ## Items Stats
 
-###Stats
+### Stats
 
-| Defense |
-| Magic |
-| Strenght |
-| Agility |
+Defense
+Magic
+Strenght
+Agility
 
-###Effects
+### Effects
 
 | Effect | Description |
 | ---- | ----------- |
