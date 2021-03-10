@@ -90,6 +90,20 @@ The master branch will be where all the game releases will be, before any releas
 - Dialogues system
 
 ### Module architecture
+The Module Architecture we’ll follow is the following one…
+First of all, we have a main Module, called App, that will let us manage all the others Modules, that are childs of the module App, and they are the next ones:
+
+- Scene Manager: This one will manage all the different scenes from the game and all his elements of each scene (Create Entities, Play Music/FX, etc...).
+- Collision: The Module Collisions will be in charge of managing when an entity collides with the ground, a wall, with other entities, etc...
+- Audio: In this case, it will manage all the Audio of our videogame, will let us load audio files, play multiple music and fx, change the volume, etc...
+- Particles: The module Particles will manage all the particles we will use. Here is where the particles will be created and managed.
+- EntityManager: Here will be defined all the different entities (player, enemies, objects, etc...), and also will manage all of them, like updating all of the entities, drawing them, etc...
+- Textures: This module will let us load, draw and manage all kinds of textures.
+- Gui Manager: This one will be in charge of creating and managing all the gui elements of the videogame (Sliders, Buttons, Checkboxes, etc...) 
+- Pathfinding: This module will be the one that calculates the possible paths for the entities to travel through the map to the specific locations.
+- Input: The module Input is one of the most important modules. It’ll let us be able to manage all the input received in the mouse, keyboard, and also gamepad. We’ll decide the keys and buttons that make each action, and the module will receive the input and manage it in order to give an output.
+- Window: The module Window just creates a Window where the game will be rendered. After creating it, we could rename the window, set the window resolution and enable/disable full screen.
+- Render: The module render is the module that creates a 2D rendering context, this is what helps us see all the elements of the game, such as the player, the enemies, objects, maps, etc...
 
 ### Game flow
 
