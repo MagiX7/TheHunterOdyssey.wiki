@@ -13,7 +13,7 @@
 * [GUI references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#gui-references)
 * [Scenario references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenario-references)
 * [Character references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#character-references)
-* Assets
+* [Assets and source](https://github.com/MagiX7/Project-II/wiki/Art-Bible#assets-and-links)
 ***
 
 ## Art Guidelines
@@ -118,7 +118,7 @@ Since our game has different classes, such as a mage, a knight, etc... We have c
 
 > Final fantasy VI
 
-## Assets and links
+## Assets and source
 
 ### Items
 
