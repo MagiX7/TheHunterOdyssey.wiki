@@ -73,25 +73,24 @@ Of the four types of artificial intelligence that exist, we will use the most ba
 ###Stats
 
 | Defense |
-|---------|
 | Magic |
-|---------|
 | Strenght |
-|---------|
 | Agility |
 
 ###Effects
 
 | Effect | Description |
 | ---- | ----------- |
-|  |  |
-|  |  |
-|  |  |
-
+| Poison | The character life drops each turn |
+| Silence | Impossibility to cast spells |
+| Death | Small amount of % to instakill |
+| Slow | Decreases characters agility |
+| Sleep | The character loses 3 turns (unless it gets hit) |
+| Reven | The character act on his own for 5 turns |
 
 ### Equipment
 
-| Item | Sprite | Description |
+| Equipment | Sprite | Description |
 | ---- | ------ | ----------- |
 | Knight Helmet |  | +3% Str / +5% Def / -2% Ag / -6% Mag |
 | Thief Cap |  | +2% Str / +6% Ag / -4% Def / -4% Mag |
@@ -111,6 +110,19 @@ Of the four types of artificial intelligence that exist, we will use the most ba
 | Leviathan Ring |  | Gives you immunity to fire |
 | Boreas Ring |  | Gives you immunity to ice |
 | Kuchau Ring |  | Gives you immunity to lightning |
+
+### Items
+
+| Item | Sprite | Description |
+| ---- | ------ | ----------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+
+
+### Key Items
+
+
 
 ## Quests and Puzzles
 
