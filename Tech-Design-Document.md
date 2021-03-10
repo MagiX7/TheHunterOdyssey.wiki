@@ -108,6 +108,8 @@ First of all, we have a main Module, called App, that will let us manage all the
 ### Game flow
 Scheme of a simple Game Loop
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_022.PNG)
+
 ### Graphics
 Our game will be executed at 1280x720 pixels of resolution, and the tiles we’re going to use have a size of 16x16. The camera we are using is the “Top-Down” seen in perspective. The Top-Down camera consists on seeing the scene over the characters, but with some perspective. The visual style of the game is Pixel Art.
 
