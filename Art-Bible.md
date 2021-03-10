@@ -13,6 +13,7 @@
 * [GUI references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#gui-references)
 * [Scenario references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenario-references)
 * [Character references](https://github.com/MagiX7/Project-II/wiki/Art-Bible#character-references)
+* Assets
 ***
 
 ## Art Guidelines
@@ -117,10 +118,49 @@ Since our game has different classes, such as a mage, a knight, etc... We have c
 
 > Final fantasy VI
 
-## Link to assets
+## Assets and links
 
+### Items
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_001.png)
 
+Link to the source [here](https://cheekyinkling.itch.io/shikashis-fantasy-icons-pack)
+
+### Characters
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_002.png)
+
+Link to the source [here](https://alexdraws.itch.io/pixel-champions)
+
+### Equipment
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_003.png)
+
+Link to the source [here](https://clockworkraven.itch.io/free-rpg-icon-pack-100-accessories-and-armor-clockwork-raven-studios)
+
+### Dungeons
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_004.png)
+
+Link to the source [here](https://the-low-res-artist.itch.io/free-pack)
+
+### Interior
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_005.png)
+
+Link to the source [here](https://the-low-res-artist.itch.io/free-pack)
+
+### Exterior
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_006.png)
+
+Link to the source [here](https://the-low-res-artist.itch.io/free-pack)
+
+### Font
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_007.png)
+
+Link to the source [here](https://www.dafont.com/es/game-over-cre.font?text=hello+lucas+hawar+you%2C+hm%3F+punto)
 [Return to index](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-bible)
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
