@@ -104,7 +104,7 @@ Agility
 | Thief Boots |  | +0.5% Str / +2.5% Ag / -1% Def / -1.5% Mag |
 | Wizard Boots |  | +2% Mag / +1% Ag / -0.5% Def / -1.5% Str |
 | Healer Boots |  | -2% Str / +1.5% Def / -1% Ag / +2 Mag |
-| Elden Ring |  | +25% Str / +25% Def / + 25% Ag / +25% Mag |
+| Elden Ring |  | +25% Str / +25% Def / +25% Ag / +25% Mag |
 | God Ring |  | Revives you once time each battle |
 | Hefesto Ring |  | Gives you immunity to fire |
 | Leviathan Ring |  | Gives you immunity to fire |
