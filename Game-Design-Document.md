@@ -115,14 +115,33 @@ Of the four types of artificial intelligence that exist, we will use the most ba
 
 | Item | Sprite | Description |
 | ---- | ------ | ----------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-
+| Potion |  | Restores a small amount of life |
+| Ultra Potion |  | Restores a considerable amount of life |
+| Omni Potion |  | Restores all life to all team members |
+| Fairy Tear |  | Restores a small amount of mana |
+| Fairy Wing |  | Restores a considerable amount of mana |
+| Fairy in a bottle |  | Restore all mana to all team members |
+| Elixir of Gods |  | Restores all life and mana to all team members |
+| God Hand |  | Revive a fallen ally |
+| Alcohol |  | Increments the character strength but lowers the defense |
+| Hermes feet |  | Increments the ally agility |
+| Antidote |  | Neutralizes poison effect |
+| Cricket |  | Neutralizes silence effect |
+| Bell |  | Wakes up one character |
+| Straitjacket |  | Cures Reven |
 
 ### Key Items
 
-
+| Key Item | Sprite | Description |
+| ---- | ------ | ----------- |
+| Red Key |  | Opens the north Final Boss area |
+| Blue Key |  | Opens the east side area |
+| Yellow Key |  | Opens the west side area |
+| Green Key |  | Opens the First Boss room |
+| Broken Key |  | Opens the chest room |
+| Heavy Rock |  | It can be used by putting it on a plate |
+| Orb Fragment x2 |  | Combined with the others parts gives access to the separated room |
+| Orb Power x2 |  | Combined with the others parts gives access to the separated room |
 
 ## Quests and Puzzles
 
