@@ -70,14 +70,33 @@ Of the four types of artificial intelligence that exist, we will use the most ba
 
 ## Items Stats
 
-# Equipment
+###Stats
+
+| Defense |
+|---------|
+| Magic |
+|---------|
+| Strenght |
+|---------|
+| Agility |
+
+###Effects
+
+| Effect | Description |
+| ---- | ----------- |
+|  |  |
+|  |  |
+|  |  |
+
+
+### Equipment
 
 | Item | Sprite | Description |
 | ---- | ------ | ----------- |
 | Knight Helmet |  | +3% Str / +5% Def / -2% Ag / -6% Mag |
 | Thief Cap |  | +2% Str / +6% Ag / -4% Def / -4% Mag |
 | Wizard Cap |  | +5% Mag / +3% Ag / -2% Def / -6% Str |
-| Healer Cap |  | 4% Str / +3% Def / -3% Ag / +4% Mag |
+| Healer Cap |  | +4% Str / +3% Def / -3% Ag / +4% Mag |
 | Knight Armour |  | +10% Str / +15% Def / -20% Ag / -10% Mag |
 | Thief Breastplate |  | +5% Str / +25% Ag / -10% Def / -15% Mag |
 | Wizard Coat |  | +20% Mag / +10% Ag / -5% Def / -15% Str |
@@ -86,6 +105,12 @@ Of the four types of artificial intelligence that exist, we will use the most ba
 | Thief Boots |  | +0.5% Str / +2.5% Ag / -1% Def / -1.5% Mag |
 | Wizard Boots |  | +2% Mag / +1% Ag / -0.5% Def / -1.5% Str |
 | Healer Boots |  | -2% Str / +1.5% Def / -1% Ag / +2 Mag |
+| Elden Ring |  | +25% Str / +25% Def / + 25% Ag / +25% Mag |
+| God Ring |  | Revives you once time each battle |
+| Hefesto Ring |  | Gives you immunity to fire |
+| Leviathan Ring |  | Gives you immunity to fire |
+| Boreas Ring |  | Gives you immunity to ice |
+| Kuchau Ring |  | Gives you immunity to lightning |
 
 ## Quests and Puzzles
 
