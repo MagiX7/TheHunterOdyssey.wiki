@@ -58,7 +58,7 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 The start of the game will be on the village but the main area of the game is the dungeon, this area is like a big puzzle itself, it is designed to be explored so the player will advance by collecting key items in order to reach the final boss of the game.
 The dungeon map is below, as you can see there are different main areas that can be unlocked by collecting the key items needed. The diagram shows how all the doors and key items are connected, the door and the key are related by their colour so you can see wich door will be unlocked by witch key item.
 
-![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/art_bible_001.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/map.png)
 
 ## Units
 
