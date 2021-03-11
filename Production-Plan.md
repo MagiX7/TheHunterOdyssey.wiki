@@ -28,7 +28,9 @@
 We will be using **Github Projects**, in order to track and organize the multiple tasks and see how the project is progressing.
 It will have 3 columns: "To Do", "In Progress" and "Done".
 
-If you want to see more details, click [here](https://docs.google.com/spreadsheets/d/1mSviYnjy0yKY1oo7nwX8tC_E-Wz21iGWsXU0PPpK720/edit#gid=0)
+We will have different sheets for every week. In each sheet, we have the supposed tasks that we have to do that week. Each task has an estimated time and then the real time that took to achieve that task. We calculate the deviation of time and if we lost time on doing that task, the cell will be painted in red, but if the task is done in less time that the expected, the cell will be painted in green. On the other hand, if the estimated time and the real time is the same, the cell will be painted in grey.  
+
+If you want to see more details, click [here](https://docs.google.com/spreadsheets/d/1OrG3We85K7Tfnm333zmeJfdsOaGq8s2qLEXLlGelLH4/edit?usp=sharing)
 
 ### Milestones
 
