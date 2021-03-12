@@ -60,7 +60,7 @@ The dungeon map is below, as you can see there are different main areas that can
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/map.png)
 
-## Units
+## Enemies
 
 ## Artificial Intelligence
 
@@ -81,8 +81,6 @@ In this case the enemy will be balanced in terms of defense and attack but will 
 - Final boss:
 
 The final boss will be a combination of all the previous ones, it will have many life points, a very powerful attack and a lot of agility, in this case the AI ​​will not have preferences over any action because the enemy is very equipped with defense and attack, it will only have preferences according to his own state or that of the player, if the enemy is about to die it will prioritize the defense and if the AI ​​detects that the player is about to die it will prioritize the attack.
-
-## Buildings
 
 ## Items Stats
 
