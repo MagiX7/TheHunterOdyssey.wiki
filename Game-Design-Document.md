@@ -33,6 +33,7 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 ## Controls
 
+in keyboard
 - [W] Move Forward
 
 - [A] Move Left
@@ -43,17 +44,27 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 - [E] Open Inventory
 
-- [Left Click] Interact with objects and the UI
+In Menu - inventory - combat:
+
+- [Left Click] Interact with objects and the UI buttons
 
 Controls with Xbox control:
 
+In Game:
+
 - [Left Joystick] Move the player
 
-- [ X ] Interact with objects and the UI 
-
-- [A] Open Inventory
+- [Y] Open Inventory
 
 - [Start Button] Open Menu
+
+In Menu - inventory - combat:
+
+-[A] accept
+
+-[B] Decline or go back
+
+- [Left Joystick and pad] Move the selection 
 
 ## Gameplay Features
 
