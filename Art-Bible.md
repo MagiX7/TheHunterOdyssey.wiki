@@ -132,6 +132,17 @@ Link to the source [here](https://cheekyinkling.itch.io/shikashis-fantasy-icons-
 
 Link to the source [here](https://alexdraws.itch.io/pixel-champions)
 
+### Enemies
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_008.png)
+
+Links to the sources:
+
+* [Mecha Golem.](https://darkpixel-kronovi.itch.io/mecha-golem-free)
+* [Floating Skull.](https://untiedgames.itch.io/floating-skull-enemy)
+* [Flying Eye Bat.](https://luizmelo.itch.io/monsters-creatures-fantasy)
+* [Grim Reaper.](https://darkpixel-kronovi.itch.io/undead-executioner)
+
 ### Equipment
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Art%20Bible/Assets_003.png)
