@@ -270,18 +270,29 @@ Optick is a super-lightweight C++ profiler for games. It provides access for all
 
 #### How to use
 
-We will add `OPTICK_FRAME("Main Loop")` to mark our main loop.
-{photo}
+First of all, we will need to download the last release from Optick's github [here](https://github.com/bombomby/optick/releases)
+
+After the code is in our project, we need to include the file named "optick.h": `#include "optick.h`. After that, we are all set to start.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_027.png)
+
+To mark our main loop, we are going to use `OPTICK_FRAME("Main Loop")`.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_023.PNG)
 
 If we want to see how much time a function took, we will use `OPTICK_EVENT()` or `OPTICK_EVENT("My Function")` at the beginning of it.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_024.png)
+
 Alternatively we can also write `OPTICK_CATEGORY("Name", Optick::Category::(category))`.
-{photo}
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_025.png)
 
 In case we want to declare a new thread with Optick, we will be using `OPTICK_THREAD("My Thread")`.
-{photo}
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_026.png)
 
 To visit the official website of Optick, click [**here**](https://optick.dev/).
-
 
 
 [Return to index](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#index)
