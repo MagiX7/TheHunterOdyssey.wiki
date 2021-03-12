@@ -33,7 +33,8 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 ## Controls
 
-in keyboard
+In keyboard
+
 - [W] Move Forward
 
 - [A] Move Left
