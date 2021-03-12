@@ -156,18 +156,18 @@ Agility
 | Leviathan Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/leviathan_ring.png) | Gives you immunity to water |
 | Boreas Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/boreas_ring.png) | Gives you immunity to ice |
 | Kuchau Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/kuchau_ring.png) | Gives you immunity to lightning |
-| Copper Sword |  | 100 damage points |
-| Iron Sword |  | 150 damage points |
-| God Sword |  | 200 damage points |
-| Short Knife |  | 80 damage points |
-| Silver Knife |  | 120 damage points |
-| Diamond Knife |  | 160 damage points |
-| Wood Staff |  | 100 magical points |
-| Metal Staff |  | 150 magical points |
-| Dragon Staff |  | 200 magical points |
-| Wood Wand |  | 100 magical points |
-| Wand |  | 150 magical points |
-| Fairy Wand |  | 200 magical points |
+| Copper Sword | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/copper_sword.png) | 100 damage points |
+| Iron Sword | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/iron_sword.png) | 150 damage points |
+| God Sword | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/god_sword.png) | 200 damage points |
+| Short Knife | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/short_knife.png) | 80 damage points |
+| Silver Knife | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/silver_knife.png) | 120 damage points |
+| Diamond Knife | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/diamond_knife.png) | 160 damage points |
+| Wood Staff | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wood_staff.png) | 100 magical points |
+| Metal Staff | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/iron_staff.png) | 150 magical points |
+| Dragon Staff | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/dragon_staff.png) | 200 magical points |
+| Wood Wand | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wood_wand.png) | 100 magical points |
+| Thunder Wand | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thunder_wand.png) | 150 magical points |
+| Fairy Wand | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/fairy_wand.png) | 200 magical points |
 
 ### Items
 
