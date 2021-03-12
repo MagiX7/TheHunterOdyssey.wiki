@@ -11,7 +11,7 @@ We will be explaining the tools for reporting bugs, methods, all production stag
 - [QA Process](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-process)
 
 
-## Pre-production (Concept Discovery)
+## Concept Discovery
 
 In the pre-production stage we made the videogame's documentation before starting coding. We had a good idea and started to plan it, polished it and prepared a pitch to convince the investors.
 
@@ -21,7 +21,7 @@ The code was also adapted to the new tools we will be using, letting it ready fo
 - **Two** meetings per week.
 -  Lead revises the tasks done so far.
 
-## Production (Vertical Slice & Alpha)
+## Vertical Slice & Alpha
 
 The game production will start on **Monday, 15th March** just after the Concept Discovery delivery. Here we will begin to code and start making the game itself.
 
@@ -34,7 +34,7 @@ After every meet up, we will be testing a build to see if some bugs appeared.
 - **Emergency meet up** if a member is hard stuck with a task.
 
 
-## Post-production (Gold)
+## Gold
 In this stage, we can not add more assets to the game. We will mainly focus on: polishing, testing, and fixing bugs.
 
 ### Workflow
