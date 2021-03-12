@@ -49,7 +49,7 @@ Controls with Xbox control:
 
 - [Left Joystick] Move the player
 
-- [X] Interact with objects and the UI 
+- [ X ] Interact with objects and the UI 
 
 - [A] Open Inventory
 
