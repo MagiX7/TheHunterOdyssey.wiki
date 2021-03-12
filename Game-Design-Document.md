@@ -185,5 +185,7 @@ The last one is a puzzle integrated on the map, the objective is find the key it
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/puzzle_3.PNG)
 
+[Return to index](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#index)
+
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
 
