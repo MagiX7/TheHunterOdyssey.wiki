@@ -101,5 +101,6 @@ If you want to see more details, click [here](https://docs.google.com/spreadshee
 | Member can not work because personal stuff | Very High | Redistribute his work to the rest of the members |
 | One of the game pillars does not work, makes the game boring | Very High | Think a new game pillar or rewrite the actual game pillar to make it more fun |
 
+[Return to index](https://github.com/MagiX7/Project-II/wiki/Production-Plan#index)
 
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
