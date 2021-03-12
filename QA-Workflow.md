@@ -1,15 +1,14 @@
-# QA Workflow
 In this page we will explain the different steps we will follow in order to fix a bug.
 We will be explaining the tools for reporting bugs, methods, all production stages workflow, software to be used, milestone delivery protocol, QA process and bug properties to ensure that the final result is a high-quality product with a solid code.
 
-# Index
+## Index
 - [Pre-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#pre-production-concept-discovery)
 - [Production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#production-vertical-slice--alpha)
 - [Post-production](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#post-production-gold)
 - [Tools used](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#tools-used)
 - [Milestones](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#milestones)
 - [QA Process](https://github.com/MagiX7/Project-II/wiki/QA-Workflow#qa-process)
-
+***
 
 ## Concept Discovery
 
