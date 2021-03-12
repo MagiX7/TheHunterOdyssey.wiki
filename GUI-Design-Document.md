@@ -42,11 +42,11 @@ The main menu it will present the player with the following options:
 
 _Concept of the main menu_
 
-_{image}_
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/main_menu_concept.png)
 
 _Main menu workflow_
 
-_{imagen}_
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/main_menu_workflow.png)
 
 ## In-Game Interface (HUD)
 
@@ -77,11 +77,11 @@ equipped on them and it will be the place where we can equip our characters with
 
 _Concept of the HUD_
 
-_{image}_
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/battle_concept.png)
 
 _HUD workflow_
 
-_{image}_
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/battle_workflow.png)
 
 ## Pause menu
 
@@ -99,11 +99,11 @@ The pause menu, appearing when the player clicks the pause key, it will show opt
 
 _Concept of the pause menu_
 
-_{image}_
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/pause_menu_concept.png)
 
 _Pause menu workflow_
 
-_{image}_
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/pause_menu_workflow.png)
 
 ## Victory and defeat screen
 
@@ -126,6 +126,14 @@ It will show two rectangles with different options:
 * **Continue**: when click this option the player will appear on the last saved point of the game. 
 
 * **Return to Title**: this option will send the player to the main menu, and when the player come back to play, he/she will appear on the last saved point of the game.
+
+_Concept of the victory and defeat screen_
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/win_lose_screen_concept.png)
+
+_Victory and defeat screen workflow_
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/GUI%20Document/win_lose_screen_workflow.png)
 
 [Return to index](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#index)
 
