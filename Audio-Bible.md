@@ -1,12 +1,12 @@
 ## Index
 
-1. [Music style](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-style)
-2. [Implementation](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#implementation)
-3. [Types of sounds](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#types-of-sounds)
-4. [Inspiration and references](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#inspiration-and-references)
-5. [Technology](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#technology)
-6. [Samples](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#samples)
-7. [Music licenses](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-licenses)
+* [Music style](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-style)
+* [Implementation](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#implementation)
+* [Types of sounds](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#types-of-sounds)
+* [Inspiration and references](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#inspiration-and-references)
+* [Technology](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#technology)
+* [Samples](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#samples)
+* [Music licenses](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-licenses)
 ***
 
 ## Music style
