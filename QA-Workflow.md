@@ -35,7 +35,8 @@ After every meet up, we will be testing a build to see if some bugs appeared.
 
 
 ## Gold
-In this stage, we can not add more assets to the game. We will mainly focus on: polishing, testing, and fixing bugs.
+At this point, we mainly will focus in polishing and fixing bugs, but also implementing items usage or controller support, among other stuff.
+Also we will prepare the trailer for the game.
 
 ### Workflow
 - **Weekly meet up** to see how each member is doing with his tasks.
