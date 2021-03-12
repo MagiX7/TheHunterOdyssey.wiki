@@ -34,7 +34,7 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 ## Controls
 
-### In keyboard
+### Keyboard
 
 In Game:
 
@@ -52,7 +52,7 @@ In Menu - inventory - combat:
 
 - [Left Click] Interact with objects and the UI buttons
 
-### Controls with Xbox control:
+### Controls with Xbox gamepad:
 
 In Game:
 
