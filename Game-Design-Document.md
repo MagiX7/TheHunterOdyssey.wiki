@@ -1,4 +1,4 @@
-## Content
+## Index
 
 - [Game Pillars](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#game-pillars)
 - [Narrative Structure](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#narrative-structure)
