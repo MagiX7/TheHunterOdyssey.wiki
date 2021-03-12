@@ -1,6 +1,6 @@
 # Production Plan
 
-## Content
+## Index
 
 - [General Calendar](https://github.com/MagiX7/Project-II/wiki/Production-Plan#general-calendar)
 
