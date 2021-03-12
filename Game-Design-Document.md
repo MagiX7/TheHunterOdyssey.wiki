@@ -79,7 +79,7 @@ In Menu - inventory - combat:
 
 ## Maps
 
-The village is were the game starts, it has some important locations like the INN, where the player can recover their life and magic points, the shop, where the player can buy new items fot the battle, and the bar where the player will meet the hunter and will join the team. In this area will be some NPCs and their houses wich you can talk and explore for getting new items.
+The village is were the game starts, it has some important locations like the INN, where the player can recover their life and magic points, the shop, where the player can buy new items fot the battle, and the bar where the player will meet the thief and will join the team. In this area will be some NPCs and their houses wich you can talk and explore for getting new items.
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/village.png)
 
