@@ -59,19 +59,27 @@ _*Audacity: free tool used to create or modify audios easily._
 
 ### Ambient
 
-Some musics and themes are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20Files/Audio%20Bible/Music)
+We will need, aproximately, 15 musics and themes.
+
+* Some musics and themes are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20Files/Audio%20Bible/Music)
 
 ### Entities
 
-Some FX are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20Files/Audio%20Bible/FX/Entities)
+For this, we will need, more or less, 20 different types of sounds.
+
+* Some FX are [here](https://github.com/MagiX7/Project-II/tree/master/docs/Wiki%20Files/Audio%20Bible/FX/Entities)
 
 ### Interactuable elements
 
-{To be recorded or selected}
+This type of FX we will need only a few, something like 10.
+
+* {To be recorded or selected}
 
 ### UI
 
-{To be recorded or selected}
+We will need around 6 or 7 FX.
+
+* {To be recorded or selected}
 
 ## Music licenses
 
