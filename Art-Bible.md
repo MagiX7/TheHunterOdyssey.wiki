@@ -1,4 +1,4 @@
-## Index:
+## Index
 *  [Art guidelines](https://github.com/MagiX7/Project-II/wiki/Art-Bible#art-guidelines)
 * [Scenarios](https://github.com/MagiX7/Project-II/wiki/Art-Bible#scenarios)
 * [Camera view](https://github.com/MagiX7/Project-II/wiki/Art-Bible#camera-view)
