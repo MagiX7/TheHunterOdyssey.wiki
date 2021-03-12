@@ -8,6 +8,7 @@
 - [Units](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#units)
 - [Artificial Intelligence](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#artificial-intelligence)
 - [Buildings](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#buildings)
+***
 
 ## Game Pillars
 
