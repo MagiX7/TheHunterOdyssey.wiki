@@ -273,7 +273,7 @@ Optick is a super-lightweight C++ profiler for games. It provides access for all
 We will add `OPTICK_FRAME("Main Loop")` to mark our main loop.
 {photo}
 
-If we want to see how much time a function took, we will use `OPTICK_EVENT()` at the beginning of it.
+If we want to see how much time a function took, we will use `OPTICK_EVENT()` or `OPTICK_EVENT("My Function")` at the beginning of it.
 Alternatively we can also write `OPTICK_CATEGORY("Name", Optick::Category::(category))`.
 {photo}
 
