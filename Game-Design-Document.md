@@ -127,18 +127,18 @@ Agility
 
 | Effect | Sprite | Description |
 | ---- |  ------ |----------- |
-| Poison | The character life drops each turn |
-| Silence | Impossibility to cast spells |
-| Death | Small amount of % to instakill |
-| Slow | Decreases characters agility |
-| Sleep | The character loses 3 turns (unless it gets hit) |
-| Reven | The character act on his own for 5 turns |
+| Poison | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/poison.png) | The character life drops each turn |
+| Silence | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/silence.png) | Impossibility to cast spells |
+| Death | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/death.png) | Small amount of % to instakill |
+| Slow | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/slow.png) | Decreases characters agility |
+| Sleep | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/sleep.png) | The character loses 3 turns (unless it gets hit) |
+| Reven | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/reven.png) | The character act on his own for 5 turns |
 
 ### Equipment
 
 | Equipment | Sprite | Description |
 | ---- | ------ | ----------- |
-| Knight Helmet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/test.png) | +3% Str / +5% Def / -2% Ag / -6% Mag |
+| Knight Helmet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/knight_helmet.png) | +3% Str / +5% Def / -2% Ag / -6% Mag |
 | Thief Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thief_cap.png) | +2% Str / +6% Ag / -4% Def / -4% Mag |
 | Wizard Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wizard_cap.png) | +5% Mag / +3% Ag / -2% Def / -6% Str |
 | Healer Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/healer_cap.png) | +4% Str / +3% Def / -3% Ag / +4% Mag |
@@ -184,9 +184,9 @@ Agility
 | Alcohol | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/alcohol.png) | Increments the character strength but lowers the defense |
 | Hermes feet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/hermes_feet.png) | Increments the ally agility |
 | Antidote | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/antidote.png) | Neutralizes poison effect |
-| Cricket |  | Neutralizes silence effect |
-| Bell |  | Wakes up one character |
-| Straitjacket |  | Cures Reven |
+| Lira | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/lira.png) | Neutralizes silence effect |
+| Horn | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/horn.png) | Wakes up one character |
+| Straitjacket | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/straitjacket.png) | Cures Reven |
 
 ### Key Items
 
