@@ -153,7 +153,7 @@ Agility
 | Elden Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/elden_ring.png) | +25% Str / +25% Def / +25% Ag / +25% Mag |
 | God Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/god_ring.png) | Revives you once time each battle |
 | Hefesto Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/hefesto_ring.png) | Gives you immunity to fire |
-| Leviathan Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/leviathan_ring.png) | Gives you immunity to fire |
+| Leviathan Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/leviathan_ring.png) | Gives you immunity to water |
 | Boreas Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/boreas_ring.png) | Gives you immunity to ice |
 | Kuchau Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/kuchau_ring.png) | Gives you immunity to lightning |
 | Copper Sword |  | 100 damage points |
@@ -192,14 +192,14 @@ Agility
 
 | Key Item | Sprite | Description |
 | ---- | ------ | ----------- |
-| Red Key |  | Opens the north Final Boss area |
-| Blue Key |  | Opens the east side area |
-| Yellow Key |  | Opens the west side area |
-| Green Key |  | Opens the First Boss room |
-| Broken Key |  | Opens the chest room |
-| Heavy Rock |  | It can be used by putting it on a plate |
-| Orb Fragment x2 |  | Combined with the others parts gives access to the separated room |
-| Orb Power x2 |  | Combined with the others parts gives access to the separated room |
+| Red Key | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/red_key_item.png) | Opens the north Final Boss area |
+| Blue Key | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/blue_key_item.png) | Opens the east side area |
+| Yellow Key | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/yellow_key_item.png) | Opens the west side area |
+| Green Key | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/green_key_item.png) | Opens the First Boss room |
+| Rusty Key | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/rusty_key_item.png) | Opens the chest room |
+| Heavy Rock | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/heavy_rock.png) | It can be used by putting it on a plate |
+| Orb Fragment x2 | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/orb_fragment.png) | Combined with the others parts gives access to the separated room |
+| Orb Power x2 | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/orb_power.png) | Combined with the others parts gives access to the separated room |
 
 ## Quests and Puzzles
 
