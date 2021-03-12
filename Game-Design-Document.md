@@ -140,7 +140,7 @@ Agility
 | ---- | ------ | ----------- |
 | Knight Helmet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/test.png) | +3% Str / +5% Def / -2% Ag / -6% Mag |
 | Thief Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thief_cap.png) | +2% Str / +6% Ag / -4% Def / -4% Mag |
-| Wizard Cap | https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wizard_cap.png | +5% Mag / +3% Ag / -2% Def / -6% Str |
+| Wizard Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wizard_cap.png) | +5% Mag / +3% Ag / -2% Def / -6% Str |
 | Healer Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/healer_cap.png) | +4% Str / +3% Def / -3% Ag / +4% Mag |
 | Knight Armour | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/knight_armour.png) | +10% Str / +15% Def / -20% Ag / -10% Mag |
 | Thief Breastplate | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thief_breastplate.png) | +5% Str / +25% Ag / -10% Def / -15% Mag |
