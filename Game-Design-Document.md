@@ -138,7 +138,7 @@ Agility
 
 | Equipment | Sprite | Description |
 | ---- | ------ | ----------- |
-| Knight Helmet |  | +3% Str / +5% Def / -2% Ag / -6% Mag |
+| Knight Helmet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/test.png) | +3% Str / +5% Def / -2% Ag / -6% Mag |
 | Thief Cap |  | +2% Str / +6% Ag / -4% Def / -4% Mag |
 | Wizard Cap |  | +5% Mag / +3% Ag / -2% Def / -6% Str |
 | Healer Cap |  | +4% Str / +3% Def / -3% Ag / +4% Mag |
