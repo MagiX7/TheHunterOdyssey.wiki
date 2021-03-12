@@ -127,4 +127,6 @@ It will show two rectangles with different options:
 
 * **Return to Title**: this option will send the player to the main menu, and when the player come back to play, he/she will appear on the last saved point of the game.
 
+[Return to index](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document#index)
+
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
