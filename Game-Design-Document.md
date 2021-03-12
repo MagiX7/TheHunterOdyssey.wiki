@@ -126,6 +126,8 @@ Agility
 | Leviathan Ring |  | Gives you immunity to fire |
 | Boreas Ring |  | Gives you immunity to ice |
 | Kuchau Ring |  | Gives you immunity to lightning |
+|  |  |  |
+|  |  |  |
 
 ### Items
 
