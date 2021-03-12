@@ -1,5 +1,3 @@
-# AUDIO BIBLE
-
 ## Index
 
 1. [Music style](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-style)
@@ -9,6 +7,7 @@
 5. [Technology](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#technology)
 6. [Samples](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#samples)
 7. [Music licenses](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#music-licenses)
+***
 
 ## Music style
 
