@@ -35,6 +35,8 @@ When they are ready, the protagonists will enter the dungeon together to fulfill
 
 ### In keyboard
 
+In Game:
+
 - [W] Move Forward
 
 - [A] Move Left
