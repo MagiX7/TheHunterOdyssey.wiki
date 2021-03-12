@@ -61,9 +61,9 @@ In Game:
 
 In Menu - inventory - combat:
 
--[A] accept
+- [A] accept
 
--[B] Decline or go back
+- [B] Decline or go back
 
 - [Left Joystick and pad] Move the selection 
 
