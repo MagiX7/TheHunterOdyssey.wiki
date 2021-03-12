@@ -126,8 +126,18 @@ Agility
 | Leviathan Ring |  | Gives you immunity to fire |
 | Boreas Ring |  | Gives you immunity to ice |
 | Kuchau Ring |  | Gives you immunity to lightning |
-|  |  |  |
-|  |  |  |
+| Copper Sword |  | 100 damage points |
+| Iron Sword |  | 150 damage points |
+| God Sword |  | 200 damage points |
+| Short Knife |  | 80 damage points |
+| Silver Knife |  | 120 damage points |
+| Diamond Knife |  | 160 damage points |
+| Wood Staff |  | 100 magical points |
+| Metal Staff |  | 150 magical points |
+| Dragon Staff |  | 200 magical points |
+| Wood Wand |  | 100 magical points |
+| Wand |  | 150 magical points |
+| Fairy Wand |  | 200 magical points |
 
 ### Items
 
@@ -167,11 +177,11 @@ There will be three main puzzles on the game.
 
 The first one is the mirror room where you will be controlling two characters at the same time, one is you and the other is your mirror side, wich will be moving the opposite side of your character. The objective is to reach the end of the room and get the key objects to advance on the game. Here is the puzzle diagram:
 
-![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/puzzle_1.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/puzzle_2.png)
 
 The second one is the ice block room, in this one you will need to think your movements in order to reach the X with the ice block, the problem is that the ice block don't stop unless it reach a rock, so the player will need to think his actions for completing this puzzle. Here is the puzzle diagram:
 
-![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/puzzle_2.png)
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/puzzle_1.png)
 
 The last one is a puzzle integrated on the map, the objective is find the key item "Heavy Rock" so the player can use it by putting it on a pressure plate so the puzzle can be completed with the player staying on the other pressure plate. Here is the puzzle diagram:
 
