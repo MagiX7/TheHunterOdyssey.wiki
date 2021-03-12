@@ -47,11 +47,11 @@ The Hunter Odyssey will be released exclusively on PC. The game will let the pla
 ## Development overview
 ### Development team
 - David Jesús González: Is the Lead of the group, he will work a little on all the different aspects of the development. But over all, he will code.
-- Adrián Aroca: He will be coder and he will also help David with design Tasks. But actually, he will help all the teammates when they need some help.
+- Adrián Aroca: He will be QA and coder. But actually, he will help all the teammates when they need some help.
 - Oriol Bernal: Is the main artist of the game. He is the one who will take the art decisions.
 - Carlos Megía: Is the audio designer of the game, he will choose the soundtrack of the different areas of the game, the sound effects, and the ui effects on the menu and character dialogue.
 - David Lira: Is the designer of the game, he will create the map, items and their stats, characters abilities, puzzles design, etc.
-- Unai Díaz: He will be coder and he will also write the story of the game in collaboration with the other teammates.
+- Unai Díaz: He will be the manager, and he will also write the story of the game in collaboration with the other teammates.
 - Lucas Pérez: He will be coder and he will also design the UI collaborating with the main artist.
 
 ### Development environment
