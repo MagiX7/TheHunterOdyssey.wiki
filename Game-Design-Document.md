@@ -79,6 +79,14 @@ In Menu - inventory - combat:
 
 ## Maps
 
+The village is were the game starts, it has some important locations like the INN, where the player can recover their life and magic points, the shop, where the player can buy new items fot the battle, and the bar where the player will meet the hunter and will join the team. In this area will be some NPCs and their houses wich you can talk and explore for getting new items.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/village.png)
+
+The graveyard is the connection between the village and the dungeon, there are some graves and you can explore them to get new items.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/graveyard.png)
+
 The start of the game will be on the village but the main area of the game is the dungeon, this area is like a big puzzle itself, it is designed to be explored so the player will advance by collecting key items in order to reach the final boss of the game.
 The dungeon map is below, as you can see there are different main areas that can be unlocked by collecting the key items needed. The diagram shows how all the doors and key items are connected, the door and the key are related by their colour so you can see wich door will be unlocked by witch key item.
 
