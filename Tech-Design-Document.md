@@ -270,4 +270,6 @@ To visit the official website of Optick, click [**here**](https://optick.dev/).
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
 
+[Return to index](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#index)
+
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
