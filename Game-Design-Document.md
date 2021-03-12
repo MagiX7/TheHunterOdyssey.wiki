@@ -139,23 +139,23 @@ Agility
 | Equipment | Sprite | Description |
 | ---- | ------ | ----------- |
 | Knight Helmet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/test.png) | +3% Str / +5% Def / -2% Ag / -6% Mag |
-| Thief Cap |  | +2% Str / +6% Ag / -4% Def / -4% Mag |
-| Wizard Cap |  | +5% Mag / +3% Ag / -2% Def / -6% Str |
-| Healer Cap |  | +4% Str / +3% Def / -3% Ag / +4% Mag |
-| Knight Armour |  | +10% Str / +15% Def / -20% Ag / -10% Mag |
-| Thief Breastplate |  | +5% Str / +25% Ag / -10% Def / -15% Mag |
-| Wizard Coat |  | +20% Mag / +10% Ag / -5% Def / -15% Str |
-| Healer Coat |  | -20% Str / +15% Def / -10% Ag / +20 Mag |
-| Knight Boots |  | +1% Str / +1.5% Def / -2% Ag / -1% Mag |
-| Thief Boots |  | +0.5% Str / +2.5% Ag / -1% Def / -1.5% Mag |
-| Wizard Boots |  | +2% Mag / +1% Ag / -0.5% Def / -1.5% Str |
-| Healer Boots |  | -2% Str / +1.5% Def / -1% Ag / +2 Mag |
-| Elden Ring |  | +25% Str / +25% Def / +25% Ag / +25% Mag |
-| God Ring |  | Revives you once time each battle |
-| Hefesto Ring |  | Gives you immunity to fire |
-| Leviathan Ring |  | Gives you immunity to fire |
-| Boreas Ring |  | Gives you immunity to ice |
-| Kuchau Ring |  | Gives you immunity to lightning |
+| Thief Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thief_cap.png) | +2% Str / +6% Ag / -4% Def / -4% Mag |
+| Wizard Cap | https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wizard_cap.png | +5% Mag / +3% Ag / -2% Def / -6% Str |
+| Healer Cap | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/healer_cap.png) | +4% Str / +3% Def / -3% Ag / +4% Mag |
+| Knight Armour | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/knight_armour.png) | +10% Str / +15% Def / -20% Ag / -10% Mag |
+| Thief Breastplate | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thief_breastplate.png) | +5% Str / +25% Ag / -10% Def / -15% Mag |
+| Wizard Coat | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wizard_coat.png) | +20% Mag / +10% Ag / -5% Def / -15% Str |
+| Healer Coat | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/healer_coat.png) | -20% Str / +15% Def / -10% Ag / +20 Mag |
+| Knight Boots | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/knight_boots.png) | +1% Str / +1.5% Def / -2% Ag / -1% Mag |
+| Thief Boots | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/thief_boots.png) | +0.5% Str / +2.5% Ag / -1% Def / -1.5% Mag |
+| Wizard Boots | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/wizard_boots.png) | +2% Mag / +1% Ag / -0.5% Def / -1.5% Str |
+| Healer Boots | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/healer_boots.png) | -2% Str / +1.5% Def / -1% Ag / +2 Mag |
+| Elden Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/elden_ring.png) | +25% Str / +25% Def / +25% Ag / +25% Mag |
+| God Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/god_ring.png) | Revives you once time each battle |
+| Hefesto Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/hefesto_ring.png) | Gives you immunity to fire |
+| Leviathan Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/leviathan_ring.png) | Gives you immunity to fire |
+| Boreas Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/boreas_ring.png) | Gives you immunity to ice |
+| Kuchau Ring | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/kuchau_ring.png) | Gives you immunity to lightning |
 | Copper Sword |  | 100 damage points |
 | Iron Sword |  | 150 damage points |
 | God Sword |  | 200 damage points |
