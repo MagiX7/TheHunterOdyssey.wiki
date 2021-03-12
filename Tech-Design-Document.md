@@ -265,9 +265,23 @@ To visit the official website of PhysFS, click [**here**](https://icculus.org/ph
 ### Optick
 Optick is a super-lightweight C++ profiler for games. It provides access for all the necessary tools required for efficient performance analysis and optimization: instrumentation, switch-contexts, sampling, GPU counters. 
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
+
+#### How to use
+
+We will add `OPTICK_FRAME("Main Loop")` to mark our main loop.
+{photo}
+
+If we want to see how much time a function took, we will use `OPTICK_EVENT()` at the beginning of it.
+Alternatively we can also write `OPTICK_CATEGORY("Name", Optick::Category::(category))`.
+{photo}
+
+In case we want to declare a new thread with Optick, we will be using `OPTICK_THREAD("Thread Name")`.
+{photo}
+
 To visit the official website of Optick, click [**here**](https://optick.dev/).
 
-![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
+
 
 [Return to index](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#index)
 
