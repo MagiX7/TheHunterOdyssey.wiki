@@ -277,7 +277,7 @@ If we want to see how much time a function took, we will use `OPTICK_EVENT()` or
 Alternatively we can also write `OPTICK_CATEGORY("Name", Optick::Category::(category))`.
 {photo}
 
-In case we want to declare a new thread with Optick, we will be using `OPTICK_THREAD("Thread Name")`.
+In case we want to declare a new thread with Optick, we will be using `OPTICK_THREAD("My Thread")`.
 {photo}
 
 To visit the official website of Optick, click [**here**](https://optick.dev/).
