@@ -125,8 +125,8 @@ Agility
 
 ### Effects
 
-| Effect | Description |
-| ---- | ----------- |
+| Effect | Sprite | Description |
+| ---- |  ------ |----------- |
 | Poison | The character life drops each turn |
 | Silence | Impossibility to cast spells |
 | Death | Small amount of % to instakill |
