@@ -82,4 +82,8 @@ _dungeon_theme_1, dungeon_theme_2, final_boss_theme, game_over, intro_theme, vil
 All FX are from https://kronbits.itch.io/freesfx
 
 
+
+
+[Return to index](https://github.com/MagiX7/Project-II/wiki/Audio-Bible#index)
+
 [Return Home](https://github.com/MagiX7/Project-II/wiki)
