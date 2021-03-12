@@ -173,17 +173,17 @@ Agility
 
 | Item | Sprite | Description |
 | ---- | ------ | ----------- |
-| Potion |  | Restores a small amount of life |
-| Ultra Potion |  | Restores a considerable amount of life |
-| Omni Potion |  | Restores all life to all team members |
-| Fairy Tear |  | Restores a small amount of mana |
-| Fairy Wing |  | Restores a considerable amount of mana |
-| Fairy in a bottle |  | Restore all mana to all team members |
-| Elixir of Gods |  | Restores all life and mana to all team members |
-| God Hand |  | Revive a fallen ally |
-| Alcohol |  | Increments the character strength but lowers the defense |
-| Hermes feet |  | Increments the ally agility |
-| Antidote |  | Neutralizes poison effect |
+| Potion | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/potion.png) | Restores a small amount of life |
+| Ultra Potion | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/ultra_potion.png) | Restores a considerable amount of life |
+| Omni Potion | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/omni_potion.png) | Restores all life to all team members |
+| Fairy Tear | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/fairy_tear.png) | Restores a small amount of mana |
+| Fairy Wing | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/fairy_wing.png) | Restores a considerable amount of mana |
+| Fairy in a bottle | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/fairy_in_a_bottle.png) | Restore all mana to all team members |
+| Elixir of Gods | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/elixir_of_gods.png) | Restores all life and mana to all team members |
+| God Hand | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/god_hand.png) | Revive a fallen ally |
+| Alcohol | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/alcohol.png) | Increments the character strength but lowers the defense |
+| Hermes feet | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/hermes_feet.png) | Increments the ally agility |
+| Antidote | ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/antidote.png) | Neutralizes poison effect |
 | Cricket |  | Neutralizes silence effect |
 | Bell |  | Wakes up one character |
 | Straitjacket |  | Cures Reven |
