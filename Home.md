@@ -9,7 +9,7 @@ The Hunter Odyssey is our RPG turn-based video game based on the roots of the ge
 Full Studios is formed by seven students of the Bachelor's degree in Video Game Design and Development. Here you have all the information about each student, such as his role at the team and also a link to their social media accounts:
 
 - **Adrián Aroca Mascaraque**
-    - **Role**: 
+    - **Role**: QA
     - Github account [**here**](https://github.com/adrianam4)
 
 - **Oriol Bernal Martínez**
@@ -17,7 +17,7 @@ Full Studios is formed by seven students of the Bachelor's degree in Video Game 
     - Github account [**here**](https://github.com/UriKurae)
 
 - **Unai Diaz de Garayo Serrano**
-    - **Role**: 
+    - **Role**: UI
     - Github account [**here**](https://github.com/unaidiaz)
 
 - **David Jesús González López**
@@ -29,7 +29,7 @@ Full Studios is formed by seven students of the Bachelor's degree in Video Game 
     - Github account [**here**](https://github.com/davidlira19)
 
 - **Carlos Megia Zubillaga**
-    - **Role**: 
+    - **Role**: Management
     - Github account [**here**](https://github.com/Chuchocoronel)
 - **Lucas Pérez García**
     - **Role**: Coder
