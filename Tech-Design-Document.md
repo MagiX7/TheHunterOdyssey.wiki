@@ -1,5 +1,3 @@
-# Tech Design Document
-
 ## Index
 
 - [Game overview](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#game-overview)
@@ -27,6 +25,7 @@
   - [SDL](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#sdl)
   - [PhysFS](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#physfs)
   - [Optick](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#optick)
+***
 
 ## Game overview
 
