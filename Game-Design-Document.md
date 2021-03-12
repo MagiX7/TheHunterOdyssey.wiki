@@ -53,6 +53,8 @@ Controls with Xbox control:
 
 - [A] Open Inventory
 
+- [Start Button] Open Menu
+
 ## Gameplay Features
 
 - Turn-based combat system
