@@ -3,11 +3,19 @@
 - [Game Pillars](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#game-pillars)
 - [Narrative Structure](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#narrative-structure)
 - [Controls](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#controls)
+  - [Keyboard](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#keyboard)
+  - [Controls with Xbox gamepad](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#controls-with-xbox-gamepad)
 - [Gameplay Features](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#gameplay-features)
 - [Maps](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#maps)
-- [Units](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#units)
+- [Enemies](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#enemies)
 - [Artificial Intelligence](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#artificial-intelligence)
-- [Buildings](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#buildings)
+- [Items stats](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#items-stats)
+  - [Stats](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#stats)
+  - [Effects](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#effects)
+  - [Equipment](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#equipment)
+  - [Items](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#items)
+  - [Key Items](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#key-items)
+- [Quests and puzzles](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document#quests-and-puzzles)
 ***
 
 ## Game Pillars
@@ -124,10 +132,13 @@ The final boss will be a combination of all the previous ones, it will have many
 
 ### Stats
 
-Defense
-Magic
-Strenght
-Agility
+- Defense
+
+- Magic
+
+- Strenght
+
+- Agility
 
 ### Effects
 
