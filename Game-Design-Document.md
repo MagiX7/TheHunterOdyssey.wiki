@@ -95,6 +95,11 @@ The dungeon map is below, as you can see there are different main areas that can
 
 ## Enemies
 
+These are some of the enemies the player will find on the dungeon. All the enemies of the game will have defined stats and their artificial intelligence wich will be explained later. The first two enemies will be bosses of the game, they are the golem and the executioner, the golem will have a high amount of life and the executioner will cast the spell death randomly killing some of the allies.
+The other two enemies will be present as random encounters on the dungeon, the floating skull will deal magic damage while the flying eye will deal physical damage.
+
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Game%20Design%20Document/enemies.png)
+
 ## Artificial Intelligence
 
 Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is, we will assign the NPCs a defined state to perform certain actions if a series of conditions are met and depending on the characteristics of each enemy to be defined below. In the game there will be 3 enemies that the player must defeat plus the final boss. These are the characteristics of each enemy.
