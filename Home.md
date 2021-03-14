@@ -37,10 +37,10 @@ Full Studios is formed by seven students of the Bachelor's degree in Video Game 
 
 ## Index
 
-1. [Game Design Document](https://github.com/MagiX7/Project-II/wiki/Game-Design-Document)
-2. [Tech Design Document](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document)
-3. [Production Plan](https://github.com/MagiX7/Project-II/wiki/Production-Plan)
-4. [GUI Design Document](https://github.com/MagiX7/Project-II/wiki/GUI-Design-Document)
-5. [Art Bible](https://github.com/MagiX7/Project-II/wiki/Art-Bible)
-6. [Audio Bible](https://github.com/MagiX7/Project-II/wiki/Audio-Bible)
-7. [QA Workflow](https://github.com/MagiX7/Project-II/wiki/QA-Workflow)
+1. [Game Design Document](https://github.com/MagiX7/Project-II/wiki/1.-Game-Design-Document)
+2. [Tech Design Document](https://github.com/MagiX7/Project-II/wiki/2.-Tech-Design-Document)
+3. [Production Plan](https://github.com/MagiX7/Project-II/wiki/3.-Production-Plan)
+4. [GUI Design Document](https://github.com/MagiX7/Project-II/wiki/4.-GUI-Design-Document)
+5. [Art Bible](https://github.com/MagiX7/Project-II/wiki/5.-Art-Bible)
+6. [Audio Bible](https://github.com/MagiX7/Project-II/wiki/6.-Audio-Bible)
+7. [QA Workflow](https://github.com/MagiX7/Project-II/wiki/7.-QA-Workflow)
