@@ -2,6 +2,8 @@
 
 The Hunter Odyssey is our RPG turn-based video game based on the roots of the genre. In that experience, you are a bounty hunter who has heard rumors about the prince from the most important region of the country, who is supposedly kidnapped by a majestuous monster. So, you decide to visit that famous place, with the objective of discovering all the secrets around this case.
 
+![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Home/game_cover.png)
+
 ## About Us
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Home/team_logo.png)
