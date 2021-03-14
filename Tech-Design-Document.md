@@ -19,7 +19,7 @@
 - 4 [Naming conventions](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#4-naming-conventions)
   - 4.1 [Code](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#41-code)
   - 4.2 [Files and directories](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#42-files-and-directories)
-- 5 [Technical risk](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#5-files-and-directories)
+- 5 [Technical risk](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#5-technical-risk)
 - 6 [External libraries](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#6-external-libraries)
   - 6.1 [EASTL](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#61-eastl)
   - 6.2 [SDL](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#62-sdl)
