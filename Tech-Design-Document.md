@@ -25,15 +25,15 @@
   - 6.2 [SDL](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#sdl)
   - 6.3 [PhysFS](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#physfs)
   - 6.4 [Optick](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#optick)
-    - [How to use](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#how-to-use)
+    - 6.4.1 [How to use](https://github.com/MagiX7/Project-II/wiki/Tech-Design-Document#how-to-use)
 ***
 
-## Game overview
+## 1. Game overview
 
-### Game summary
+### 1.1 Game summary
 The Hunter Odyssey is our RPG turn-based video game based on the roots of the genre. In that experience, you are a bounty hunter who has heard rumors about the prince from the most important region of the country, who is supposedly kidnapped by a majestuous monster. So, you decide to visit that famous place, with the objective of discovering all the secrets around this case.
 
-### Platform target
+### 1.2 Platform target
 The Hunter Odyssey will be released exclusively on PC. The game will let the players play with Keyboard, and also with Gamepad. The minimum requirements of your PC to play at 60 fps with a resolution of 1280x720 pixels are the next ones:
 
 | Hardware | Requirements |
@@ -44,8 +44,8 @@ The Hunter Odyssey will be released exclusively on PC. The game will let the pla
 | Free disk space | 1GB |
 | SO | Windows 10 |
 
-## Development overview
-### Development team
+## 2. Development overview
+### 2.1 Development team
 - David Jesús González: Is the Lead of the group, he will work a little on all the different aspects of the development. But over all, he will code.
 - Adrián Aroca: He will be QA and coder. But actually, he will help all the teammates when they need some help.
 - Oriol Bernal: Is the main artist of the game. He is the one who will take the art decisions.
@@ -54,7 +54,7 @@ The Hunter Odyssey will be released exclusively on PC. The game will let the pla
 - Unai Díaz: He will be the manager, and he will also write the story of the game in collaboration with the other teammates.
 - Lucas Pérez: He will be coder and he will also design the UI collaborating with the main artist.
 
-### Development environment
+### 2.2 Development environment
 This video game will be developed in C++, using the external libraries EASTL, SDL and PhysFS.
 
 #### Software development
@@ -69,7 +69,7 @@ We will use Visual Studio Enterprise 2019 v16.7.5 (Coding and Building) Tiled (D
 | Free disk space |  |
 | SO | Windows 7, 8.1, 10 |
 
-### Github branching
+### 2.3 Github branching
 We will have 3 different types of branches, the development one, the bug fixes one, and the master one.
 
 The development branch will be the biggest branch, it will be used for creating new features in the game and all the development related pushes. This branch can be divided when implementing different features at the same time.
@@ -80,8 +80,8 @@ The master branch will be where all the game releases will be, before any releas
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_001.png)
 
-## Technical features
-### Technical requirements
+## 3. Technical features
+### 3.1 Technical requirements
 - RPG Turn-Based combat
 - Enemies AI
 - Animations
@@ -89,7 +89,7 @@ The master branch will be where all the game releases will be, before any releas
 - Pathfinding
 - Dialogues system
 
-### Module architecture
+### 3.2 Module architecture
 The Module Architecture we’ll follow is the following one…
 First of all, we have a main Module, called App, that will let us manage all the others Modules, that are childs of the module App, and they are the next ones:
 
@@ -105,33 +105,33 @@ First of all, we have a main Module, called App, that will let us manage all the
 - Window: The module Window just creates a Window where the game will be rendered. After creating it, we could rename the window, set the window resolution and enable/disable full screen.
 - Render: The module render is the module that creates a 2D rendering context, this is what helps us see all the elements of the game, such as the player, the enemies, objects, maps, etc...
 
-### Game flow
+### 3.3 Game flow
 Scheme of a simple Game Loop
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_022.PNG)
 
-### Graphics
+### 3.4 Graphics
 Our game will be executed at 1280x720 pixels of resolution, and the tiles we’re going to use have a size of 16x16. The camera we are using is the “Top-Down” seen in perspective. The Top-Down camera consists on seeing the scene over the characters, but with some perspective. The visual style of the game is Pixel Art.
 
-### Audio
+### 3.5 Audio
 The game audio will have 2 channels to display 2 different layers of audio, one for background music (playing music all the time) and the other for all type of audio effects. The format files will be _.ogg_ for background and _.wav_ for FX. The audio style of the game will be medieval and fantasy.
 
-### Artificial intelligence
+### 3.6 Artificial intelligence
 Of the four types of artificial intelligence that exist, we will use the most basic of all, the state machine, that is to say, we will assign the NPCs a defined state to perform certain actions and if a series of conditions are met, the state and actions will change. In battles, artificial intelligence will take into account the life of the player and the enemy and will choose one attack or another depending on whether it should win the battle or if it should lose it.
 
-### Physics
+### 3.7 Physics
 This game won’t have complex physics. It won’t be physics based on forces, the physics we’re going to implement are just colliders. The colliders we’ll implement are the next ones:
   - Colliders of the limits of the world (interior and exterior).
   - Colliders of the playable characters.
   - Colliders of the items the player can take.
   - Colliders for some puzzles
 
-### Data management
+### 3.8 Data management
 Our team will use XML documents to save and load all the information required. The game will save information when the player wants to do it (before battles or entering dungeons). The game will load also when the player requests it.
 
-## Naming conventions
+## 4. Naming conventions
 
-### Code
+### 4.1 Code
 The game application is written in english using C++ language. To have a clear and consistent code, the workers must follow the next guidelines (the same we used in Development of Videogames):
   - Variables (Local and Global)
     - Use camelCase
@@ -211,7 +211,7 @@ The game application is written in english using C++ language. To have a clear a
 
     ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_016.png)
 
-### Files and directories
+### 4.2 Files and directories
 -Directories have to be named using TitleCase.
 
 -Files, instead, have to be named using snake_case.
@@ -231,7 +231,7 @@ The game application is written in english using C++ language. To have a clear a
 
 #### UML
 
-## Technical risk
+## 5. Technical risk
 - We never developed a RPG video game.
 - We are using a new library for us, called EASTL (data management) and PhysFs (abstract access to archives), that may give us some knowledge problems. 
 - Multiple scene management.
@@ -242,33 +242,33 @@ The game application is written in english using C++ language. To have a clear a
 - Let the player changing in real time between different playable characters
 - Make that our teammate follow us by using pathfinding.
 
-## External libraries
+## 6. External libraries
 
-### EASTL
+### 6.1 EASTL
 EASTL is the Electronic Arts standard template library. It includes containers, algorithms and iterators for development. This library has high performance. 
 
 To visit the EASTL official website, click [**here**](https://eastl.docsforge.com/master/getting-started/).
 
 To download the EASTL library, click [**here**](https://github.com/electronicarts/EASTL).
 
-### SDL
+### 6.2 SDL
 SDL is a library designed to provide low level access to audio, keyboard, mouse, joystick and graphics hardware via OpenGL and direct3D. 
 
 To visit the official website of SDL, click [**here**](https://www.libsdl.org/).
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_021.png)
 
-### PhysFS
+### 6.3 PhysFS
 PhysFS is a library designed for decrypt files(.ZIP, .7Z, .ISO, .GRP, .PAK, .HOG, .MVL, .WAD, .VDF, .SLB). 
 
 To visit the official website of PhysFS, click [**here**](https://icculus.org/physfs/).
 
-### Optick
+### 6.4 Optick
 Optick is a super-lightweight C++ profiler for games. It provides access for all the necessary tools required for efficient performance analysis and optimization: instrumentation, switch-contexts, sampling, GPU counters. 
 
 ![](https://github.com/MagiX7/Project-II/blob/master/docs/Wiki%20Files/Tech%20Design%20Document/tech_design_document_020.png)
 
-#### How to use
+#### 6.4.1 How to use
 
 First of all, we will need to download the last release from Optick's github [here](https://github.com/bombomby/optick/releases)
 
